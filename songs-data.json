@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:53:16.421Z",
+  "updatedAt": "2026-12-01T07:56:38.013Z",
   "songs": [
     {
       "title": "خیال",
@@ -45120,7 +45120,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-12-01T07:53:14.985Z"
+      "createdAt": "2026-12-01T07:53:14.985Z",
+      "scaleId": "minor:Dm"
     }
   ],
   "chordColors": {
