@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T21:19:06.798Z",
+  "updatedAt": "2026-12-01T07:53:16.421Z",
   "songs": [
     {
       "title": "خیال",
@@ -44564,6 +44564,563 @@
       "chordColors": {},
       "createdAt": "2026-11-27T21:13:51.186Z",
       "favorite": true
+    },
+    {
+      "title": "بارون دلم خواست",
+      "artist": "شادمهر عقیلی",
+      "lyrics": "صدای نم نم بارون، تو که نیستی چه دلگیره\nهوا وقتی میشه ابری، دلم واسه تو میگیره\nمنم قطره بارون، که میشینه روی موهات\nاگه حتی شکستم مــــن، نیاری خم به ابروهات\nمن دلم بارونُ خواست بارون دلم خواست\nچند قدم با تو توو خیابون دلم خواست\nفقط چند ثانیه پیشه تو باشم\nبا تو چند تا جمله آروم دلم خواست\nدلم بارونُ خواست بارون دلم خواست\nچند قدم با تو توو خیابون دلم خواست\nفقط چند ثانیه پیشه تو باشم\nبا تو چند تا جمله آروم دلم خواست\nاگه میری یه کاری کن، پل های پشت سرت باشه\nحواست باشه شاید این، مسیر آخرت باشه\nچشاتو بستی رواسمی که خواستی رو تنت باشه\nعجب دنیای نامردی، که عشقت دشمنت باشه\nمن دلم بارونُ خواست بارون دلم خواست\nچند قدم با تو توو خیابون دلم خواست\nفقط چند ثانیه پیشه تو باشم\nبا تو چند تا جمله آروم دلم خواست\nدلم بارونُ خواست بارون دلم خواست\nچند قدم با تو توو خیابون دلم خواست\nفقط چند ثانیه پیشه تو باشم\nبا تو چند تا جمله آروم دلم خواست\nارسالکننده :",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Eb   Dm    Eb    Dm",
+            "placements": [
+              {
+                "name": "Eb",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 5
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "   Eb                         Dm   ",
+            "placements": [
+              {
+                "name": "Eb",
+                "col": 3
+              },
+              {
+                "name": "Dm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدای نم نم بارون، تو که نیستی چه دلگیره",
+            "source": "صدای نم نم بارون، تو که نیستی چه دلگیره"
+          },
+          {
+            "kind": "chords",
+            "source": "     Dm                       Cm     ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هوا وقتی میشه ابری، دلم واسه تو میگیره",
+            "source": "هوا وقتی میشه ابری، دلم واسه تو میگیره"
+          },
+          {
+            "kind": "chords",
+            "source": "    Eb                    Dm    ",
+            "placements": [
+              {
+                "name": "Eb",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منم قطره بارون، که میشینه روی موهات",
+            "source": "منم قطره بارون، که میشینه روی موهات"
+          },
+          {
+            "kind": "chords",
+            "source": "     Dm                       Cm     ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اگه حتی شکستم مــــن، نیاری خم به ابروهات",
+            "source": "اگه حتی شکستم مــــن، نیاری خم به ابروهات"
+          },
+          {
+            "kind": "chords",
+            "source": "         Gm         Eb               Dm         ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 9
+              },
+              {
+                "name": "Eb",
+                "col": 20
+              },
+              {
+                "name": "Dm",
+                "col": 37
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من دلم بارونُ خواست بارون دلم خواست",
+            "source": "من دلم بارونُ خواست بارون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "          Dm          ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند قدم با تو توو خیابون دلم خواست",
+            "source": "چند قدم با تو توو خیابون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "      Cm      ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 6
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط چند ثانیه پیشه تو باشم",
+            "source": "فقط چند ثانیه پیشه تو باشم"
+          },
+          {
+            "kind": "chords",
+            "source": "          Dm          ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو چند تا جمله آروم دلم خواست",
+            "source": "با تو چند تا جمله آروم دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "     Gm     ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلم بارونُ خواست بارون دلم خواست",
+            "source": "دلم بارونُ خواست بارون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "         Dm         ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند قدم با تو توو خیابون دلم خواست",
+            "source": "چند قدم با تو توو خیابون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "      Cm      ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 6
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط چند ثانیه پیشه تو باشم",
+            "source": "فقط چند ثانیه پیشه تو باشم"
+          },
+          {
+            "kind": "chords",
+            "source": "         Dm                     Bb         ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 9
+              },
+              {
+                "name": "Bb",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو چند تا جمله آروم دلم خواست",
+            "source": "با تو چند تا جمله آروم دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Cm     Eb     Dm     Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 4
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Gm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Cm     Eb     Dm     Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 4
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Gm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "     Eb                        Dm     ",
+            "placements": [
+              {
+                "name": "Eb",
+                "col": 5
+              },
+              {
+                "name": "Dm",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اگه میری یه کاری کن، پل های پشت سرت باشه",
+            "source": "اگه میری یه کاری کن، پل های پشت سرت باشه"
+          },
+          {
+            "kind": "chords",
+            "source": "    Dm                          Cm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "حواست باشه شاید این، مسیر آخرت باشه",
+            "source": "حواست باشه شاید این، مسیر آخرت باشه"
+          },
+          {
+            "kind": "chords",
+            "source": "    Eb                            Dm    ",
+            "placements": [
+              {
+                "name": "Eb",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشاتو بستی رواسمی که خواستی رو تنت باشه",
+            "source": "چشاتو بستی رواسمی که خواستی رو تنت باشه"
+          },
+          {
+            "kind": "chords",
+            "source": "       Dm                      Cm       ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عجب دنیای نامردی، که عشقت دشمنت باشه",
+            "source": "عجب دنیای نامردی، که عشقت دشمنت باشه"
+          },
+          {
+            "kind": "chords",
+            "source": "         Gm         Eb               Dm         ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 9
+              },
+              {
+                "name": "Eb",
+                "col": 20
+              },
+              {
+                "name": "Dm",
+                "col": 37
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من دلم بارونُ خواست بارون دلم خواست",
+            "source": "من دلم بارونُ خواست بارون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "          Dm          ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند قدم با تو توو خیابون دلم خواست",
+            "source": "چند قدم با تو توو خیابون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "      Cm      ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 6
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط چند ثانیه پیشه تو باشم",
+            "source": "فقط چند ثانیه پیشه تو باشم"
+          },
+          {
+            "kind": "chords",
+            "source": "          Dm          ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو چند تا جمله آروم دلم خواست",
+            "source": "با تو چند تا جمله آروم دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "     Gm     ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلم بارونُ خواست بارون دلم خواست",
+            "source": "دلم بارونُ خواست بارون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "         Dm         ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند قدم با تو توو خیابون دلم خواست",
+            "source": "چند قدم با تو توو خیابون دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "      Cm      ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 6
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط چند ثانیه پیشه تو باشم",
+            "source": "فقط چند ثانیه پیشه تو باشم"
+          },
+          {
+            "kind": "chords",
+            "source": "         Dm                     Bb         ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 9
+              },
+              {
+                "name": "Bb",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو چند تا جمله آروم دلم خواست",
+            "source": "با تو چند تا جمله آروم دلم خواست"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Cm     Eb     Dm     Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 4
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Gm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ارسالکننده :",
+            "source": "ارسالکننده :"
+          }
+        ],
+        "chordCount": 58,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-01T07:53:14.985Z"
     }
   ],
   "chordColors": {
