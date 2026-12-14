@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:56:46.521Z",
+  "updatedAt": "2026-12-14T20:06:47.141Z",
   "songs": [
     {
       "title": "خیال",
@@ -3069,11 +3069,6 @@
         {
           "chord": "F",
           "start": 337,
-          "end": 346
-        },
-        {
-          "chord": "G",
-          "start": 346,
           "end": 355
         },
         {
@@ -3242,7 +3237,6 @@
         321,
         331,
         337,
-        346,
         355,
         389,
         399,
@@ -45122,6 +45116,5096 @@
       "chordColors": {},
       "createdAt": "2026-12-01T07:53:14.985Z",
       "scaleId": "minor:Dm"
+    },
+    {
+      "title": "مرغوب",
+      "artist": "شاهرخ",
+      "lyrics": "تو نیلی چشات خیسه\nادم می ترسه بنویسه\nمیترسه پاش به دل وا شه\nادم بی خود خاطر خواه شه\nدو تا چشم رطب داری\nاز عشق همیشه تب داری\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nتو چشمات توت تر داری\nخودت حتما خبر داری\nتو چشمات توت تر داری\nخودت حتما خبر داری\nچشات گفتن که بشکن\nمن شکستم شک نکردم\nهزار بار مردم و میمیرم\nباز ترک نکردم\nچشات گفتن که بشکن\nمن شکستم شک نکردم\nهزار بار مردم و میمیرم\nباز ترک نکردم\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nچشات رنگش لعاب داره\nرو موجاش التهاب داره\nچشات رنگش لعاب داره\nرو موجاش التهاب داره\nولی بی دین لامذهب\nزیارتش ثواب داره\nولی بی دین لامذهب\nزیارتش ثواب داره\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nچشات از جنس مرغوبه\nچقدر حال چشات خوبه\nارسالکننده :",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "G7  Fm  G#maj7  Cm7  Cm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 4
+              },
+              {
+                "name": "G#maj7",
+                "col": 8
+              },
+              {
+                "name": "Cm7",
+                "col": 16
+              },
+              {
+                "name": "Cm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7  Fm  G#maj7  Cm7  Cm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 4
+              },
+              {
+                "name": "G#maj7",
+                "col": 8
+              },
+              {
+                "name": "Cm7",
+                "col": 16
+              },
+              {
+                "name": "Cm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7  Fm  G#maj7  Cm7  Cm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 4
+              },
+              {
+                "name": "G#maj7",
+                "col": 8
+              },
+              {
+                "name": "Cm7",
+                "col": 16
+              },
+              {
+                "name": "Cm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7  Fm  G#maj7  Cm7  Cm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 4
+              },
+              {
+                "name": "G#maj7",
+                "col": 8
+              },
+              {
+                "name": "Cm7",
+                "col": 16
+              },
+              {
+                "name": "Cm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm7          Cm     ",
+            "placements": [
+              {
+                "name": "Cm7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو نیلی چشات خیسه",
+            "source": "تو نیلی چشات خیسه"
+          },
+          {
+            "kind": "chords",
+            "source": "G   Fm     G#maj7      ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 4
+              },
+              {
+                "name": "G#maj7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ادم می ترسه بنویسه",
+            "source": "ادم می ترسه بنویسه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm7                Cm    ",
+            "placements": [
+              {
+                "name": "Cm7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "میترسه پاش به دل وا شه",
+            "source": "میترسه پاش به دل وا شه"
+          },
+          {
+            "kind": "chords",
+            "source": "G       Fm          G#maj7  ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 8
+              },
+              {
+                "name": "G#maj7",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ادم بی خود خاطر خواه شه",
+            "source": "ادم بی خود خاطر خواه شه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Fm        ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دو تا چشم رطب داری",
+            "source": "دو تا چشم رطب داری"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Fm             ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "از عشق همیشه تب داری",
+            "source": "از عشق همیشه تب داری"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7  G#         Cm     ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "G#",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو چشمات توت تر داری",
+            "source": "تو چشمات توت تر داری"
+          },
+          {
+            "kind": "chords",
+            "source": "G7  G#  Cm         ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "G#",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 8
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خودت حتما خبر داری",
+            "source": "خودت حتما خبر داری"
+          },
+          {
+            "kind": "chords",
+            "source": "G7  G#         Cm     ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "G#",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو چشمات توت تر داری",
+            "source": "تو چشمات توت تر داری"
+          },
+          {
+            "kind": "chords",
+            "source": "G7  G#  Cm         ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "G#",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 8
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خودت حتما خبر داری",
+            "source": "خودت حتما خبر داری"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm        Cm          ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات گفتن که بشکن",
+            "source": "چشات گفتن که بشکن"
+          },
+          {
+            "kind": "chords",
+            "source": "G#          Cm         ",
+            "placements": [
+              {
+                "name": "G#",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من شکستم شک نکردم",
+            "source": "من شکستم شک نکردم"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm          Cm     ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هزار بار مردم و میمیرم",
+            "source": "هزار بار مردم و میمیرم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       G7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "باز ترک نکردم",
+            "source": "باز ترک نکردم"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm        Cm          ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات گفتن که بشکن",
+            "source": "چشات گفتن که بشکن"
+          },
+          {
+            "kind": "chords",
+            "source": "G#          Cm         ",
+            "placements": [
+              {
+                "name": "G#",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من شکستم شک نکردم",
+            "source": "من شکستم شک نکردم"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm          Cm     ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هزار بار مردم و میمیرم",
+            "source": "هزار بار مردم و میمیرم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       G7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "باز ترک نکردم",
+            "source": "باز ترک نکردم"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G    Fm   Cm           ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات رنگش لعاب داره",
+            "source": "چشات رنگش لعاب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "G    Fm     Cm       ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رو موجاش التهاب داره",
+            "source": "رو موجاش التهاب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "G    Fm   Cm           ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات رنگش لعاب داره",
+            "source": "چشات رنگش لعاب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "G    Fm     Cm       ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 5
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رو موجاش التهاب داره",
+            "source": "رو موجاش التهاب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm         Cm      ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ولی بی دین لامذهب",
+            "source": "ولی بی دین لامذهب"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm           G7   ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زیارتش ثواب داره",
+            "source": "زیارتش ثواب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm        G#       ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "G#",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ولی بی دین لامذهب",
+            "source": "ولی بی دین لامذهب"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm            G7   ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زیارتش ثواب داره",
+            "source": "زیارتش ثواب داره"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "G            Fm        ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشات از جنس مرغوبه",
+            "source": "چشات از جنس مرغوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     G     G#       ",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 7
+              },
+              {
+                "name": "G#",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چقدر حال چشات خوبه",
+            "source": "چقدر حال چشات خوبه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm  G  D7  Cm Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 4
+              },
+              {
+                "name": "D7",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Fm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ارسالکننده :",
+            "source": "ارسالکننده :"
+          }
+        ],
+        "chordCount": 142,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T18:39:13.214Z"
+    },
+    {
+      "title": "درخت",
+      "artist": "ابی",
+      "lyrics": "توی تنهایی یک دشت بزرگ\nکه مث غربت شب بیانتهاست\nیه درخت تن سیاه سربلند\nآخرین درخت سبز سرپاست\nرو تنش زخمه ولی زخم تبر\nنه یه قلب تیر خورده نه یه اسم\nشاخههاش پر از پر پرندههاست\nکندوی پاک دخیل و طلسم\nچه پرندهها که تو جاده کوچ\nمهمون سفره سبز اون شدن\nچه مسافرا که زیر چتر اون\nبه تن خستگیشون تبر زدن\nتا یه روز تو اومدی بی خستگی\nبا یه خورجین قدیمی قشنگ\nبا تو نه سبزه نه آینه بود نه آب\nیه تبر بود با تو با اهرم سنگ\nاون درخت سربلند پر غرور\nکه سرش داره به خورشید میرسه منم منم\nاون درخت تن سپرده به تبر\nکه واسه پرندهها دلواپسه منم منم\nمن صدای سبز خاک سربی ام\nصدایی که خنجرش رو به خداست\nصدایی که توی بهت شب دشت\nنعره ای نیست ولی اوج یک صداست\nرقص دست نرمت ای تبر به دست\nبا حجوم تبر گشنه و سخت\nآخرین تصویر تلخ بودنه\nتوی ذهن سبز آخرین درخت\nحالا تو شمارش ثانیه هام\nکوبه های بی امونه تبر\nتبری که دشمن همیشه ی\nاین درخت محکم و تناور\nمن به فکر خستگی های پر پرنده هام\nتو بزن تبر بزن\nمن به فکر غربت مسافرام\nآخرین ضربه رو محکم تر بزن",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "F             Dm",
+            "placements": [
+              {
+                "name": "F",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توی تنهایی یک دشت بزرگ",
+            "source": "توی تنهایی یک دشت بزرگ"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                    F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که مث غربت شب بیانتهاست",
+            "source": "که مث غربت شب بیانتهاست"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                 Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه درخت تن سیاه سربلند",
+            "source": "یه درخت تن سیاه سربلند"
+          },
+          {
+            "kind": "chords",
+            "source": " Dm         Cm Eb   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 12
+              },
+              {
+                "name": "Eb",
+                "col": 15
+              },
+              {
+                "name": "Dm",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آخرین درخت سبز سرپاست",
+            "source": "آخرین درخت سبز سرپاست"
+          },
+          {
+            "kind": "chords",
+            "source": "F                Dm",
+            "placements": [
+              {
+                "name": "F",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رو تنش زخمه ولی زخم تبر",
+            "source": "رو تنش زخمه ولی زخم تبر"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                    F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نه یه قلب تیر خورده نه یه اسم",
+            "source": "نه یه قلب تیر خورده نه یه اسم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                 Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "شاخههاش پر از پر پرندههاست",
+            "source": "شاخههاش پر از پر پرندههاست"
+          },
+          {
+            "kind": "chords",
+            "source": " Dm      Cm Eb    Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 9
+              },
+              {
+                "name": "Eb",
+                "col": 12
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کندوی پاک دخیل و طلسم",
+            "source": "کندوی پاک دخیل و طلسم"
+          },
+          {
+            "kind": "chords",
+            "source": "        Gm            F       ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 8
+              },
+              {
+                "name": "F",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چه پرندهها که تو جاده کوچ",
+            "source": "چه پرندهها که تو جاده کوچ"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm       Eb   Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 9
+              },
+              {
+                "name": "Gm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مهمون سفره سبز اون شدن",
+            "source": "مهمون سفره سبز اون شدن"
+          },
+          {
+            "kind": "chords",
+            "source": "        Gm           F        ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 8
+              },
+              {
+                "name": "F",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چه مسافرا که زیر چتر اون",
+            "source": "چه مسافرا که زیر چتر اون"
+          },
+          {
+            "kind": "chords",
+            "source": " Dm   Cm          Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 6
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به تن خستگیشون تبر زدن",
+            "source": "به تن خستگیشون تبر زدن"
+          },
+          {
+            "kind": "chords",
+            "source": "          Gm           F         ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "F",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تا یه روز تو اومدی بی خستگی",
+            "source": "تا یه روز تو اومدی بی خستگی"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm      Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 8
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با یه خورجین قدیمی قشنگ",
+            "source": "با یه خورجین قدیمی قشنگ"
+          },
+          {
+            "kind": "chords",
+            "source": "          Gm           F         ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "F",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو نه سبزه نه آینه بود نه آب",
+            "source": "با تو نه سبزه نه آینه بود نه آب"
+          },
+          {
+            "kind": "chords",
+            "source": " Dm   Cm          Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 6
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه تبر بود با تو با اهرم سنگ",
+            "source": "یه تبر بود با تو با اهرم سنگ"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                           Cm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اون درخت سربلند پر غرور",
+            "source": "اون درخت سربلند پر غرور"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm Dm                               Dm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 3
+              },
+              {
+                "name": "Dm",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که سرش داره به خورشید میرسه منم منم",
+            "source": "که سرش داره به خورشید میرسه منم منم"
+          },
+          {
+            "kind": "chords",
+            "source": " F   Cm",
+            "placements": [
+              {
+                "name": "F",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اون درخت تن سپرده به تبر",
+            "source": "اون درخت تن سپرده به تبر"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm Cm           Cm          F",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 3
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              },
+              {
+                "name": "F",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که واسه پرندهها دلواپسه منم منم",
+            "source": " که واسه پرندهها دلواپسه منم منم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     Dm       Cm    Dm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              },
+              {
+                "name": "Dm",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من صدای سبز خاک سربی ام",
+            "source": "من صدای سبز خاک سربی ام"
+          },
+          {
+            "kind": "chords",
+            "source": "    Dm   Cm                F      ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 4
+              },
+              {
+                "name": "Cm",
+                "col": 9
+              },
+              {
+                "name": "F",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدایی که خنجرش رو به خداست",
+            "source": "صدایی که خنجرش رو به خداست"
+          },
+          {
+            "kind": "chords",
+            "source": "    Gm               F        ",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "F",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدایی که توی بهت شب دشت",
+            "source": "صدایی که توی بهت شب دشت"
+          },
+          {
+            "kind": "chords",
+            "source": "      Dm   Cm            Cm      ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 6
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Cm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نعره ای نیست ولی اوج یک صداست",
+            "source": "نعره ای نیست ولی اوج یک صداست"
+          },
+          {
+            "kind": "chords",
+            "source": "F                Dm",
+            "placements": [
+              {
+                "name": "F",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رقص دست نرمت ای تبر به دست",
+            "source": "رقص دست نرمت ای تبر به دست"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm           F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با حجوم تبر گشنه و سخت",
+            "source": "با حجوم تبر گشنه و سخت"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                 Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آخرین تصویر تلخ بودنه",
+            "source": "آخرین تصویر تلخ بودنه"
+          },
+          {
+            "kind": "chords",
+            "source": " Dm           Cm Eb  Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 1
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              },
+              {
+                "name": "Eb",
+                "col": 17
+              },
+              {
+                "name": "Dm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توی ذهن سبز آخرین درخت",
+            "source": "توی ذهن سبز آخرین درخت"
+          },
+          {
+            "kind": "chords",
+            "source": "F                Dm",
+            "placements": [
+              {
+                "name": "F",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "حالا تو شمارش ثانیه هام",
+            "source": "حالا تو شمارش ثانیه هام"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                    F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کوبه های بی امونه تبر",
+            "source": "کوبه های بی امونه تبر"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                 Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تبری که دشمن همیشه ی",
+            "source": "تبری که دشمن همیشه ی"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm      Cm Eb    Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 8
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "این درخت محکم و تناور",
+            "source": "این درخت محکم و تناور"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm Dm   Dm                 Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 3
+              },
+              {
+                "name": "Dm",
+                "col": 8
+              },
+              {
+                "name": "Cm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من به فکر خستگی های پر پرنده هام",
+            "source": "من به فکر خستگی های پر پرنده هام"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm Cm     F",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 3
+              },
+              {
+                "name": "F",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو بزن تبر بزن",
+            "source": "تو بزن تبر بزن"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm               F  Dm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 17
+              },
+              {
+                "name": "Dm",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من به فکر غربت مسافرام",
+            "source": "من به فکر غربت مسافرام"
+          },
+          {
+            "kind": "chords",
+            "source": "      Dm   Cm            Cm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 6
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Cm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آخرین ضربه رو محکم تر بزن",
+            "source": "آخرین ضربه رو محکم تر بزن"
+          }
+        ],
+        "chordCount": 95,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T18:54:31.590Z"
+    },
+    {
+      "title": "فریاد زیر آب",
+      "artist": "داریوش",
+      "lyrics": "ضیافت های عاشق را\nخوشا بخشش خوشا ایثار\nخوشا پیدا شدن در عشق\nبرای گم شدن در یار\nچه دریایی میان ماست\nخوشا دیدار ما در خواب\nچه امیـــدی به این ساحل\nخوشا فریاد زیر آب\nخوشا عشق و خوشا خون جگر خوردن\nخوشا مردن خوشا از عاشقی مردن\nاگر خوابم اگر بیدار\nاگر مستم اگر هشیار\nمرا یارای بودن نیست\nتو یاری کن مرا ای یار\nتو ای خاتون خواب من\nمن تن خسته را دریاب\nمرا همخانه کن تا صبح\nنوازش کن مرا تا خواب\nهمیشه خواب تو دیدن\nدلیل بودن من بود\nچراغ راه بیداری اگر بود\nاز تو روشن بود\nضیافت های عاشق را\nخوشا بخشش خوشا ایثار\nخوشا پیدا شدن در عشق\nبرای گم شدن در یار\nنه از دور و نه از نزدیک\nتو از خواب آمدی ای عشق\nخوشا خودســـــوزی عاشق\nمرا آتش زدی ای عشق\nخوشا عشق و خوشا خون جگر خوردن\nخوشا مردن خوشا از عاشقی مردن\nارسالکننده :",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Dm   C   Bb   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   C   Bb   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Gm Dm   Gm   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Gm",
+                "col": 12
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ضیافت های عاشق را",
+            "source": "ضیافت های عاشق را"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  C              Gm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 4
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا بخشش خوشا ایثار",
+            "source": "خوشا بخشش خوشا ایثار"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Gm Dm Gm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا پیدا شدن در عشق",
+            "source": "خوشا پیدا شدن در عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm    C         Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 6
+              },
+              {
+                "name": "Gm",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "برای گم شدن در یار",
+            "source": "برای گم شدن در یار"
+          },
+          {
+            "kind": "chords",
+            "source": "C  Dm     Dm         ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 3
+              },
+              {
+                "name": "Dm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چه دریایی میان ماست",
+            "source": "چه دریایی میان  ماست"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm       Bb           ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا دیدار ما در خواب",
+            "source": "خوشا دیدار ما در خواب"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm     Gm  Dm Gm     Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 7
+              },
+              {
+                "name": "Dm",
+                "col": 11
+              },
+              {
+                "name": "Gm",
+                "col": 14
+              },
+              {
+                "name": "Dm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چه امیـــدی به این ساحل",
+            "source": "چه امیـــدی به این ساحل"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   Bb              C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "C",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا فریاد زیر آب",
+            "source": "خوشا فریاد زیر آب"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm           C          Bb                C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 13
+              },
+              {
+                "name": "Bb",
+                "col": 24
+              },
+              {
+                "name": "C",
+                "col": 42
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا عشق و خوشا خون جگر خوردن",
+            "source": "خوشا عشق و خوشا خون جگر خوردن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         Gm          Bb             C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 11
+              },
+              {
+                "name": "Bb",
+                "col": 23
+              },
+              {
+                "name": "C",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا مردن خوشا از عاشقی مردن",
+            "source": "خوشا مردن خوشا از  عاشقی مردن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   C   Dm   C   Bb   Dm   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "Dm",
+                "col": 9
+              },
+              {
+                "name": "C",
+                "col": 14
+              },
+              {
+                "name": "Bb",
+                "col": 18
+              },
+              {
+                "name": "Dm",
+                "col": 23
+              },
+              {
+                "name": "Dm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                 Dm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اگر خوابم اگر بیدار",
+            "source": "اگر خوابم اگر بیدار"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                      ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اگر مستم اگر هشیار",
+            "source": "اگر مستم اگر هشیار"
+          },
+          {
+            "kind": "chords",
+            "source": "C              ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مرا یارای بودن نیست",
+            "source": "مرا یارای بودن نیست"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         Cm   ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو یاری کن مرا ای یار",
+            "source": "تو یاری کن مرا  ای یار"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                        Dm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو ای خاتون خواب من",
+            "source": "تو ای خاتون خواب  من"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                  ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من تن خسته را دریاب",
+            "source": "من تن خسته را  دریاب"
+          },
+          {
+            "kind": "chords",
+            "source": "C                    ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مرا همخانه کن تا صبح",
+            "source": "مرا همخانه کن تا صبح"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm      Cm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 8
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نوازش کن مرا تا خواب",
+            "source": "نوازش کن  مرا تا خواب"
+          },
+          {
+            "kind": "chords",
+            "source": "G7           F          Dm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 13
+              },
+              {
+                "name": "Dm",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "همیشه خواب تو دیدن",
+            "source": "همیشه  خواب تو دیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         Eb",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلیل بودن من بود",
+            "source": "دلیل بودن من بود"
+          },
+          {
+            "kind": "chords",
+            "source": "G7        F      Dm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "F",
+                "col": 10
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چراغ راه بیداری اگر بود",
+            "source": "چراغ  راه بیداری اگر بود"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm           Eb",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "از تو روشن بود",
+            "source": "از تو روشن بود"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   C   Bb   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   C   Bb   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Gm Dm   Gm   Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Gm",
+                "col": 12
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ضیافت های عاشق را",
+            "source": "ضیافت های عاشق را"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  C              Gm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 4
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا بخشش خوشا ایثار",
+            "source": "خوشا بخشش خوشا ایثار"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Gm Dm Gm    ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا پیدا شدن در عشق",
+            "source": "خوشا پیدا شدن در عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm    C         Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 6
+              },
+              {
+                "name": "Gm",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "برای گم شدن در یار",
+            "source": "برای گم شدن در یار"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         Dm        ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نه از دور و نه از نزدیک",
+            "source": "نه از دور و نه از نزدیک"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm           B                  C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "B",
+                "col": 13
+              },
+              {
+                "name": "C",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو از خواب آمدی ای عشق",
+            "source": "تو از خواب  آمدی ای عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  Gm Dm    Gm     Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 4
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Gm",
+                "col": 13
+              },
+              {
+                "name": "Dm",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا خودســـــوزی عاشق",
+            "source": "خوشا خودســـــوزی عاشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm            Bb         C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 14
+              },
+              {
+                "name": "C",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مرا آتش زدی ای عشق",
+            "source": "مرا آتش زدی ای عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         C          Bb                C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 11
+              },
+              {
+                "name": "Bb",
+                "col": 22
+              },
+              {
+                "name": "C",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا عشق و خوشا خون جگر خوردن",
+            "source": "خوشا عشق و خوشا خون جگر خوردن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm       Gm          Bb             C",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 9
+              },
+              {
+                "name": "Bb",
+                "col": 21
+              },
+              {
+                "name": "C",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خوشا مردن خوشا از عاشقی مردن",
+            "source": "خوشا مردن خوشا از  عاشقی مردن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ارسالکننده :",
+            "source": "ارسالکننده :"
+          }
+        ],
+        "chordCount": 118,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T19:28:37.850Z"
+    },
+    {
+      "title": "گل های پونه",
+      "artist": "سیاوش قمیشی",
+      "lyrics": "صدای خش خش برگای خزونی\nتوی گوشم ناله می کرد\nآسمون بغضشو تو\nپرده ی ابرای سیاهش پاره می کرد\nرعد و برق نگاه شهرو\nبا صداش خوابزده می کرد\nزمین از این همه سنگینی بار\nبه روی شونه ش گله می کرد\nهمچنان پای پیاده\nفارغ از صدای خشم آسمونیت\nبی خیال از ناله ها و گله های\nبرگای زرد خزونیت\nجاده های بی کسی رو\nگم می کردم آروم آروم\nتن غربت رو می شستم\nزیر قطره های بارون\nمن به یاد عطر بارون زده ی گلای پونه\nمی کشیدم پای خسته مو تو جاده\nبه هوای بوی خونه\nوقتی که صدای خونه\nمنو تا آخر جاده می کشونه\nاین سرابه توی جاده\nکه چشامو می پوشونه\nصدای خش خش برگای خزونی\nتوی گوشم ناله می کرد\nآسمون بغضشو تو\nپرده ی ابرای سیاهش پاره می کرد\nرعد و برق نگاه شهرو\nبا صداش خوابزده می کرد\nزمین از این همه سنگینی بار\nبه روی شونه ش گله می کرد\nهمچنان پای پیاده\nفارغ از صدای خشم آسمونیت\nبی خیال از ناله ها و گله های\nبرگای زرد خزونیت\nجاده های بی کسی رو\nگم می کردم آروم آروم\nتن غربت رو می شستم\nزیر قطره های بارون\nمن به یاد عطر بارون زده ی گلای پونه\nمی کشیدم پای خسته مو تو جاده\nبه هوای بوی خونه\nوقتی که صدای خونه\nمنو تا آخر جاده می کشونه\nاین سرابه توی جاده\nکه چشامو می پوشونه\nارسالکننده :",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Gm7   Cm   Gm7   Cm",
+            "placements": [
+              {
+                "name": "Gm7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 6
+              },
+              {
+                "name": "Gm7",
+                "col": 11
+              },
+              {
+                "name": "Cm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Gm7   Ab   Gm7   Cm",
+            "placements": [
+              {
+                "name": "Gm7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 6
+              },
+              {
+                "name": "Gm7",
+                "col": 11
+              },
+              {
+                "name": "Cm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Gm7   Cm",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Gm7",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Ab           G7        ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدای خش خش برگای خزونی",
+            "source": "صدای خش خش برگای خزونی"
+          },
+          {
+            "kind": "chords",
+            "source": "G7       Fm7        ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm7",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توی گوشم ناله می کرد",
+            "source": "توی گوشم ناله می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         G7        ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آسمون بغضشو تو",
+            "source": " آسمون بغضشو تو"
+          },
+          {
+            "kind": "chords",
+            "source": "G7         Fm7                    ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "پرده ی ابرای سیاهش پاره می کرد",
+            "source": "پرده ی ابرای سیاهش پاره می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm            ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رعد و برق نگاه شهرو",
+            "source": "رعد و برق نگاه شهرو"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab                         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با صداش خوابزده می کرد",
+            "source": "با صداش خوابزده می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زمین از این همه سنگینی بار",
+            "source": "زمین از این همه سنگینی بار"
+          },
+          {
+            "kind": "chords",
+            "source": "G                 Ab            ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به روی شونه ش گله می کرد",
+            "source": "به روی شونه ش گله می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7         ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "همچنان پای پیاده",
+            "source": "همچنان پای پیاده"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab          ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فارغ از صدای خشم آسمونیت",
+            "source": "فارغ از صدای خشم آسمونیت"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7         ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بی خیال از ناله ها و گله های",
+            "source": "بی خیال از ناله ها و گله های"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab       ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "برگای زرد خزونیت",
+            "source": "برگای زرد خزونیت"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7       Cm          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "جاده های بی کسی رو",
+            "source": "جاده های بی کسی  رو"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گم می کردم آروم آروم",
+            "source": "گم می کردم آروم آروم"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab            Bb7      ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تن غربت رو می شستم",
+            "source": "تن غربت رو می شستم"
+          },
+          {
+            "kind": "chords",
+            "source": "G7       Ab       ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زیر قطره های بارون",
+            "source": "زیر قطره های بارون"
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Bb7   Ab   Bb7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Bb7",
+                "col": 10
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              },
+              {
+                "name": "Bb7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7     Cm7                Cm          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 8
+              },
+              {
+                "name": "Cm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من به یاد عطر بارون زده ی گلای پونه",
+            "source": "من به یاد عطر بارون زده ی  گلای پونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab                        Bb7         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "می کشیدم پای خسته مو تو جاده",
+            "source": "می کشیدم پای خسته مو تو جاده"
+          },
+          {
+            "kind": "chords",
+            "source": "G                     ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به هوای بوی خونه",
+            "source": "به هوای بوی خونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm           G7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی که صدای خونه",
+            "source": "وقتی که صدای خونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7       Cm7              ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو تا آخر جاده می کشونه",
+            "source": "منو تا آخر جاده می کشونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         Bb7       ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "این سرابه توی جاده",
+            "source": "این سرابه توی جاده"
+          },
+          {
+            "kind": "chords",
+            "source": "G7                       ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که چشامو می پوشونه",
+            "source": "که چشامو می پوشونه"
+          },
+          {
+            "kind": "chords",
+            "source": "G7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Bb7   Ab   Bb7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Bb7",
+                "col": 10
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              },
+              {
+                "name": "Bb7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Ab           G7        ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدای خش خش برگای خزونی",
+            "source": "صدای خش خش برگای خزونی"
+          },
+          {
+            "kind": "chords",
+            "source": "G7       Fm7        ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm7",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توی گوشم ناله می کرد",
+            "source": "توی گوشم ناله می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         G7        ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آسمون بغضشو تو",
+            "source": " آسمون بغضشو تو"
+          },
+          {
+            "kind": "chords",
+            "source": "G7         Fm7                    ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Fm7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "پرده ی ابرای سیاهش پاره می کرد",
+            "source": "پرده ی ابرای سیاهش پاره می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm            ",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رعد و برق نگاه شهرو",
+            "source": "رعد و برق نگاه شهرو"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab                         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با صداش خوابزده می کرد",
+            "source": "با صداش خوابزده می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زمین از این همه سنگینی بار",
+            "source": "زمین از این همه سنگینی بار"
+          },
+          {
+            "kind": "chords",
+            "source": "G                 Ab            ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به روی شونه ش گله می کرد",
+            "source": "به روی شونه ش گله می کرد"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7         ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "همچنان پای پیاده",
+            "source": "همچنان پای پیاده"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab          ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فارغ از صدای خشم آسمونیت",
+            "source": "فارغ از صدای خشم آسمونیت"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7         ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بی خیال از ناله ها و گله های",
+            "source": "بی خیال از ناله ها و گله های"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab       ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "برگای زرد خزونیت",
+            "source": "برگای زرد خزونیت"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7       Cm          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "جاده های بی کسی رو",
+            "source": "جاده های بی کسی  رو"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گم می کردم آروم آروم",
+            "source": "گم می کردم آروم آروم"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab            Bb7      ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تن غربت رو می شستم",
+            "source": "تن غربت رو می شستم"
+          },
+          {
+            "kind": "chords",
+            "source": "G7       Ab       ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "زیر قطره های بارون",
+            "source": "زیر قطره های بارون"
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Bb7   Ab   Bb7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Bb7",
+                "col": 10
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              },
+              {
+                "name": "Bb7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7     Cm7                Cm          ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 8
+              },
+              {
+                "name": "Cm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من به یاد عطر بارون زده ی گلای پونه",
+            "source": "من به یاد عطر بارون زده ی  گلای پونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab                        Bb7         ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "می کشیدم پای خسته مو تو جاده",
+            "source": "می کشیدم پای خسته مو تو جاده"
+          },
+          {
+            "kind": "chords",
+            "source": "G                     ",
+            "placements": [
+              {
+                "name": "G",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به هوای بوی خونه",
+            "source": "به هوای بوی خونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm           G7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G7",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی که صدای خونه",
+            "source": "وقتی که صدای خونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb7       Cm7              ",
+            "placements": [
+              {
+                "name": "Bb7",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو تا آخر جاده می کشونه",
+            "source": "منو تا آخر جاده می کشونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab         Bb7       ",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Bb7",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "این سرابه توی جاده",
+            "source": "این سرابه توی جاده"
+          },
+          {
+            "kind": "chords",
+            "source": "G7                       ",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که چشامو می پوشونه",
+            "source": "که چشامو می پوشونه"
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Bb7   Ab   Bb7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Bb7",
+                "col": 10
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              },
+              {
+                "name": "Bb7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "G7   Ab   Bb7   Ab   Bb7",
+            "placements": [
+              {
+                "name": "G7",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Bb7",
+                "col": 10
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              },
+              {
+                "name": "Bb7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ارسالکننده :",
+            "source": "ارسالکننده :"
+          }
+        ],
+        "chordCount": 112,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T19:35:44.589Z"
+    },
+    {
+      "title": "ای عشق",
+      "artist": "داریوش",
+      "lyrics": "عشق به شکل پرواز پرندس\nعشق خواب یه آهوی رمندس\nمن زائری تشنه زیر باران\nعشق چشمه آبی اما کشندس\nمن میمیرم از این آب مسموم\nاما اونکه مرده از عشق\nتا قیامت هر لحظه زندس\nمن میمیرم از این آب مسموم\nمرگ عاشق عین بودن\nاوج پرواز یه پرندس\nتو که معنای عشقی به من معنا بده ای یار\nدروغ این صدا را به گور قصه ها بسپار\nصدا کن اسممو از عمق شب از نقب دیوار\nبرای زنده بودن دلیل آخرینم باش\nمنم من بذر فریاد خاک خوب سرزمینم باش\nطلوع صادق عصیان من بیداریم باش\nعشق گذشتن از مرز وجوده\nمرگ آغاز راه قصه بوده\nمن راهی شدم نگو که زوده\nاون کسی که سر سپرده\nمثل ما عاشق نبوده\nاما اون که عاشقونه\nجون سپرده هرگز نمرده",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "A      Gm                   Dm",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 7
+              },
+              {
+                "name": "Dm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عشق به شکل پرواز پرندس",
+            "source": "عشق      به شکل پرواز پرندس"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   A   Bb       Dm     Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Gm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عشق خواب یه آهوی رمندس",
+            "source": "عشق     خواب یه آهوی رمندس"
+          },
+          {
+            "kind": "chords",
+            "source": " A        Gm                  Dm",
+            "placements": [
+              {
+                "name": "A",
+                "col": 1
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Dm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من زائری تشنه زیر باران",
+            "source": "من         زائری تشنه زیر باران"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  A  Bb        Dm     Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 4
+              },
+              {
+                "name": "Bb",
+                "col": 7
+              },
+              {
+                "name": "Dm",
+                "col": 17
+              },
+              {
+                "name": "Gm",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عشق چشمه آبی اما کشندس",
+            "source": "عشق      چشمه آبی اما کشندس"
+          },
+          {
+            "kind": "chords",
+            "source": "A  Gm           D7               D",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 3
+              },
+              {
+                "name": "D7",
+                "col": 16
+              },
+              {
+                "name": "D",
+                "col": 33
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من میمیرم از این آب مسموم",
+            "source": "من  میمیرم از این آب مسموم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm         Gm ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اما اونکه مرده از عشق",
+            "source": "اما اونکه     مرده از عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm   A   Bb            A",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 5
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "A",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تا قیامت هر لحظه زندس",
+            "source": "تا قیامت   هر لحظه زندس"
+          },
+          {
+            "kind": "chords",
+            "source": "A  Gm           D7               D",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 3
+              },
+              {
+                "name": "D7",
+                "col": 16
+              },
+              {
+                "name": "D",
+                "col": 33
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من میمیرم از این آب مسموم",
+            "source": "من  میمیرم از این آب مسموم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm            Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مرگ عاشق عین بودن",
+            "source": "مرگ عاشق    عین بودن"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  A  Bb      A",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 4
+              },
+              {
+                "name": "Bb",
+                "col": 7
+              },
+              {
+                "name": "A",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اوج پرواز یه پرندس",
+            "source": "اوج پرواز یه پرندس"
+          },
+          {
+            "kind": "chords",
+            "source": "C                                        Dm",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 41
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو که معنای عشقی به من معنا بده ای یار",
+            "source": "تو که معنای عشقی به من معنا بده ای یار"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb                                      C",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دروغ این صدا را به گور قصه ها بسپار",
+            "source": "دروغ این صدا را به گور قصه ها بسپار"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                       C               Bb",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 25
+              },
+              {
+                "name": "Bb",
+                "col": 41
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صدا کن اسممو از عمق شب از نقب دیوار",
+            "source": "صدا کن اسممو از عمق شب از نقب دیوار"
+          },
+          {
+            "kind": "chords",
+            "source": "C                         Dm",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "برای زنده بودن دلیل آخرینم باش",
+            "source": "برای زنده بودن دلیل آخرینم باش"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb                                      C",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منم من بذر فریاد خاک خوب سرزمینم باش",
+            "source": "منم من بذر فریاد خاک خوب سرزمینم باش"
+          },
+          {
+            "kind": "chords",
+            "source": "A      Gm            C           Bb",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 7
+              },
+              {
+                "name": "C",
+                "col": 21
+              },
+              {
+                "name": "Bb",
+                "col": 33
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "طلوع صادق عصیان من بیداریم باش",
+            "source": "طلوع صادق عصیان من   بیداریم باش"
+          },
+          {
+            "kind": "chords",
+            "source": "A        Gm                Dm",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 9
+              },
+              {
+                "name": "Dm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عشق گذشتن از مرز وجوده",
+            "source": "عشق      گذشتن از مرز وجوده"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  A  Bb    Dm    Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 4
+              },
+              {
+                "name": "Bb",
+                "col": 7
+              },
+              {
+                "name": "Dm",
+                "col": 13
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مرگ آغاز راه قصه بوده",
+            "source": "مرگ      آغاز راه  قصه  بوده"
+          },
+          {
+            "kind": "chords",
+            "source": "A  Gm       D7                  D",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 3
+              },
+              {
+                "name": "D7",
+                "col": 12
+              },
+              {
+                "name": "D",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من راهی شدم نگو که زوده",
+            "source": "من     راهی شدم نگو که زوده"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm             Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اون کسی که سر سپرده",
+            "source": "اون کسی که    سر سپرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  A  Bb         A",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 4
+              },
+              {
+                "name": "Bb",
+                "col": 7
+              },
+              {
+                "name": "A",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مثل ما عاشق نبوده",
+            "source": "مثل ما    عاشق نبوده"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm            Gm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اما اون که عاشقونه",
+            "source": "اما اون که    عاشقونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm  A  Bb              A",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "A",
+                "col": 4
+              },
+              {
+                "name": "Bb",
+                "col": 7
+              },
+              {
+                "name": "A",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "جون سپرده هرگز نمرده",
+            "source": "جون سپرده   هرگز نمرده"
+          }
+        ],
+        "chordCount": 75,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T20:00:16.450Z"
+    },
+    {
+      "title": "صبر ایوب",
+      "artist": "جواد یساری",
+      "lyrics": "گفته بودم اگه برگردی دوباره\nغم می ره از دل و تاریکی می میره\nبعد از اون بی تو نشستن ها یه روزی\nدستای سردمو دست تو می گیره\nاومدی اما دیدم دست تو سرده\nگفتی اون روزها دیگه بر نمی گرده\nاومدی اما دیدم دست تو سرده\nگفتی اون روزها دیگه بر نمی گرده\nگفته بودم اگه برگردی می بینی\nنقش غم ها رو تو آیینه ی چشمام\nمی دونی این جا تو این خونه ی غمگین\nرنگ بی رنگی گرفته بی تو دنیام\nاومدی اما دیدم دست تو سرده\nگفتی اون روزها دیگه بر نمی گرده\nاومدی اما دیدم دست تو سرده\nگفتی اون روزها دیگه بر نمی گرده\nگفته بودم اگه برگردی می بینی\nروی این پنجره ها اسم تو مونده\nقصه ی اومدنت باز منو تنها\nتوی این تاریکی شب ها نشونده\nبی تو موندن لحظه ی جبر منه\nصبر ایوب زمان صبر منه\nخونه بی تو خونه نیست قبر منه\nبیا تا اون روزای خوبم بیاد\nدست من گرمی دستاتو می خواد\nقهر تو جونمو آتیش می زنه",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Gm   D7   D   Cm   Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 5
+              },
+              {
+                "name": "D",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   D7   D   Cm   Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 5
+              },
+              {
+                "name": "D",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "D       Cm                  Gm",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 8
+              },
+              {
+                "name": "Gm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفته بودم اگه برگردی دوباره",
+            "source": "گفته بودم اگه برگردی دوباره"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm          D7                          D",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 12
+              },
+              {
+                "name": "D",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "غم می ره از دل و تاریکی می میره",
+            "source": "غم می ره از دل و تاریکی می میره"
+          },
+          {
+            "kind": "chords",
+            "source": "D          Cm                          Gm",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Gm",
+                "col": 39
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بعد از اون بی تو نشستن ها یه روزی",
+            "source": "بعد از اون بی تو نشستن ها یه روزی"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm         D7                       D",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 11
+              },
+              {
+                "name": "D",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دستای سردمو دست تو می گیره",
+            "source": "دستای سردمو دست تو می گیره"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اومدی اما دیدم دست تو سرده",
+            "source": "اومدی اما دیدم دست تو سرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                       D            Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 25
+              },
+              {
+                "name": "Gm",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفتی اون روزها دیگه بر نمی گرده",
+            "source": "گفتی اون روزها دیگه بر نمی گرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اومدی اما دیدم دست تو سرده",
+            "source": "اومدی اما دیدم دست تو سرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                       D            Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 25
+              },
+              {
+                "name": "Gm",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفتی اون روزها دیگه بر نمی گرده",
+            "source": "گفتی اون روزها دیگه بر نمی گرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   D7   D   Cm   Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 5
+              },
+              {
+                "name": "D",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   D7   D   Cm   Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 5
+              },
+              {
+                "name": "D",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              },
+              {
+                "name": "Gm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "D         Cm                  Gm",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              },
+              {
+                "name": "Gm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفته بودم اگه برگردی می بینی",
+            "source": "گفته بودم اگه برگردی می بینی"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm         D7                       D",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 11
+              },
+              {
+                "name": "D",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نقش غم ها رو تو آیینه ی چشمام",
+            "source": "نقش غم ها رو تو آیینه ی چشمام"
+          },
+          {
+            "kind": "chords",
+            "source": "D         Cm                             Gm",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              },
+              {
+                "name": "Gm",
+                "col": 41
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "می دونی این جا تو این خونه ی غمگین",
+            "source": "می دونی این جا تو این خونه ی غمگین"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm        D7                      D",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D7",
+                "col": 10
+              },
+              {
+                "name": "D",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رنگ بی رنگی گرفته بی تو دنیام",
+            "source": "رنگ بی رنگی گرفته بی تو دنیام"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اومدی اما دیدم دست تو سرده",
+            "source": "اومدی اما دیدم دست تو سرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                       D            Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 25
+              },
+              {
+                "name": "Gm",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفتی اون روزها دیگه بر نمی گرده",
+            "source": "گفتی اون روزها دیگه بر نمی گرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 34
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اومدی اما دیدم دست تو سرده",
+            "source": "اومدی اما دیدم دست تو سرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                       D            Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 25
+              },
+              {
+                "name": "Gm",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفتی اون روزها دیگه بر نمی گرده",
+            "source": "گفتی اون روزها دیگه بر نمی گرده"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   D   Eb   F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 5
+              },
+              {
+                "name": "Eb",
+                "col": 9
+              },
+              {
+                "name": "F",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm                               Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 33
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گفته بودم اگه برگردی می بینی",
+            "source": "گفته بودم اگه برگردی می بینی"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                  Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "روی این پنجره ها اسم تو مونده",
+            "source": "روی این پنجره ها اسم تو مونده"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm                           Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قصه ی اومدنت باز منو تنها",
+            "source": "قصه ی اومدنت باز منو تنها"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                   Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 37
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توی این تاریکی شب ها نشونده",
+            "source": "توی این تاریکی شب ها نشونده"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm          Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 12
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بی تو موندن لحظه ی جبر منه",
+            "source": "بی تو موندن لحظه ی جبر منه"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "صبر ایوب زمان صبر منه",
+            "source": "صبر ایوب زمان صبر منه"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                      D          Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 24
+              },
+              {
+                "name": "Gm",
+                "col": 35
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خونه بی تو خونه نیست قبر منه",
+            "source": "خونه بی تو خونه نیست قبر منه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm    Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 6
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بیا تا اون روزای خوبم بیاد",
+            "source": "بیا تا اون روزای خوبم بیاد"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm           Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 13
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دست من گرمی دستاتو می خواد",
+            "source": "دست من گرمی دستاتو می خواد"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                    D        Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 22
+              },
+              {
+                "name": "Gm",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قهر تو جونمو آتیش می زنه",
+            "source": "قهر تو جونمو آتیش می زنه"
+          }
+        ],
+        "chordCount": 90,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T20:06:46.075Z"
     }
   ],
   "chordColors": {
