@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:27:31.068Z",
+  "updatedAt": "2026-12-14T23:17:16.142Z",
   "songs": [
     {
       "title": "خیال",
@@ -51425,6 +51425,551 @@
       "videoEndStillSeconds": 7,
       "chordColors": {},
       "createdAt": "2026-12-14T22:27:29.885Z"
+    },
+    {
+      "title": "گلدون اطلسی",
+      "artist": "مهستی",
+      "lyrics": "شاید اگر دائم بودی کنارم\nیه روز میدیدم که دوست ندارم\nمیخوام برم که تا ابد بمونم\nسخته برای هر دو مون میدونم\nشاید اگر دائم بودی کنارم\nیه روز میدیدم که دوست ندارم\nمیخوام برم که تا ابد بمونم\nسخته برای هر دو مون میدونم\nفکر نکنی دوری و اینجا نیستی\nقلب من اونجاست تو تنها نیستی\nخودم میرم عکسم ولی تو قابه\nمیشنوه حرف و ولی بی جوابــــــــــــــــــه\nرفتن من شاید یه امتحانه\nواسه شناخت تو تو این زمونه\nقصه نخور زندگی رنگارنگه\nیه وقتایی دور شدنم قشنگـــــــــــــه\nمراقب گلدون اطلسی باش\nیه وقتایی منتظر کسی باش\nکسی که چشماش یه کمی روشنه\nشاید یه قدری هم شبیه منه\nکسی که چشماش یه کمی روشنه\nشاید یه قدری هم شبیه منه",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Bm",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "شاید اگر دائم بودی کنارم",
+            "source": "شاید اگر دائم بودی کنارم"
+          },
+          {
+            "kind": "chords",
+            "source": "C               Em            D",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 16
+              },
+              {
+                "name": "D",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه روز میدیدم که دوست ندارم",
+            "source": "یه روز میدیدم که دوست ندارم"
+          },
+          {
+            "kind": "chords",
+            "source": "C           Em        Am",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 12
+              },
+              {
+                "name": "Am",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "میخوام برم که تا ابد بمونم",
+            "source": "میخوام برم که تا ابد بمونم"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Am               D       Am",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 20
+              },
+              {
+                "name": "Am",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "سخته برای هر دو مون میدونم",
+            "source": "سخته برای هر دو مون میدونم"
+          },
+          {
+            "kind": "chords",
+            "source": "D                      Bm",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Bm",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "شاید اگر دائم بودی کنارم",
+            "source": "شاید اگر دائم بودی کنارم"
+          },
+          {
+            "kind": "chords",
+            "source": "Am              C            Em",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 16
+              },
+              {
+                "name": "Em",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه روز میدیدم که دوست ندارم",
+            "source": "یه روز میدیدم که دوست ندارم"
+          },
+          {
+            "kind": "chords",
+            "source": "Am           C          Em",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 13
+              },
+              {
+                "name": "Em",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "میخوام برم که تا ابد بمونم",
+            "source": "میخوام برم که تا ابد بمونم"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Am               D       Am",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 20
+              },
+              {
+                "name": "Am",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "سخته برای هر دو مون میدونم",
+            "source": "سخته برای هر دو مون میدونم"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Em                      Bm",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 3
+              },
+              {
+                "name": "Bm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فکر نکنی دوری و اینجا نیستی",
+            "source": "فکر نکنی دوری و اینجا نیستی"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Em            D          Bm",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 17
+              },
+              {
+                "name": "Bm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قلب من اونجاست تو تنها نیستی",
+            "source": "قلب من اونجاست تو تنها نیستی"
+          },
+          {
+            "kind": "chords",
+            "source": "Em             D         Bm",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 15
+              },
+              {
+                "name": "Bm",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خودم میرم عکسم ولی تو قابه",
+            "source": "خودم میرم عکسم ولی تو قابه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm      Am                            C",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 8
+              },
+              {
+                "name": "C",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "میشنوه حرف و ولی بی جوابــــــــــــــــــه",
+            "source": "میشنوه حرف و ولی بی جوابــــــــــــــــــه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Em                   Bm",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 3
+              },
+              {
+                "name": "Bm",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "رفتن من شاید یه امتحانه",
+            "source": "رفتن من شاید یه امتحانه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm Em            D          Bm",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 17
+              },
+              {
+                "name": "Bm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "واسه شناخت تو تو این زمونه",
+            "source": "واسه شناخت تو تو این زمونه"
+          },
+          {
+            "kind": "chords",
+            "source": "Em         D         Bm",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 11
+              },
+              {
+                "name": "Bm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قصه نخور زندگی رنگارنگه",
+            "source": "قصه نخور زندگی رنگارنگه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm      Am                         C",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 8
+              },
+              {
+                "name": "C",
+                "col": 35
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه وقتایی دور شدنم قشنگـــــــــــــه",
+            "source": "یه وقتایی دور شدنم قشنگـــــــــــــه"
+          },
+          {
+            "kind": "chords",
+            "source": "Em        D     Bm",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 10
+              },
+              {
+                "name": "Bm",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "مراقب گلدون اطلسی باش",
+            "source": "مراقب گلدون اطلسی باش"
+          },
+          {
+            "kind": "chords",
+            "source": "Em       D        Bm",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 9
+              },
+              {
+                "name": "Bm",
+                "col": 18
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه وقتایی منتظر کسی باش",
+            "source": "یه وقتایی منتظر کسی باش"
+          },
+          {
+            "kind": "chords",
+            "source": "C              Em              D",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 15
+              },
+              {
+                "name": "D",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کسی که چشماش یه کمی روشنه",
+            "source": "کسی که چشماش یه کمی روشنه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm C             D         Am",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 17
+              },
+              {
+                "name": "Am",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "شاید یه قدری هم شبیه منه",
+            "source": "شاید یه قدری هم شبیه منه"
+          },
+          {
+            "kind": "chords",
+            "source": "C              Em              D",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 15
+              },
+              {
+                "name": "D",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کسی که چشماش یه کمی روشنه",
+            "source": "کسی که چشماش یه کمی روشنه"
+          },
+          {
+            "kind": "chords",
+            "source": "Bm C             D         Am",
+            "placements": [
+              {
+                "name": "Bm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "D",
+                "col": 17
+              },
+              {
+                "name": "Am",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "شاید یه قدری هم شبیه منه",
+            "source": "شاید یه قدری هم شبیه منه"
+          }
+        ],
+        "chordCount": 69,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T23:16:07.355Z",
+      "id": "s-mxnw5smz-nmgroics"
     }
   ],
   "chordColors": {
