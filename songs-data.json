@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:06:47.141Z",
+  "updatedAt": "2026-12-14T22:26:42.450Z",
   "songs": [
     {
       "title": "خیال",
@@ -50206,6 +50206,910 @@
       "videoEndStillSeconds": 7,
       "chordColors": {},
       "createdAt": "2026-12-14T20:06:46.075Z"
+    },
+    {
+      "title": "تو میتونی",
+      "artist": "شهرام شب پره",
+      "lyrics": "وقتی جای خنده غم\nمی شینه روی لبام\nتشنه ی نوازشم\nخسته از خستگیام\nوقتی که دستای من\nگرمی دستی می خواد\nوقتی یه لحظه خوشی\nبه سراغم نمیاد\nتو می تونی غمامو خاک کنی\nگونه های خیسمو پاک کنی\nتو می تونی دلمو شاد کنی\nمنو از درد و غم آزاد کنی\nماه همیشه عاشقه\nتو همیشه عاشقی\nتویی که مسبب\nلذت دقایقی\nبه تن مرده ی من\nتو می تونی جون بدی\nبه رگای خشک من\nقطره قطره خون بدی\nتو می تونی غمامو خاک کنی\nگونه های خیسمو پاک کنی\nتو می تونی دلمو شاد کنی\nمنو از درد و غم آزاد کنی\nوقتی که شب می رسه\nآسمون سیاه می شه\nغم و غصه تو دلم\nقد یه دنیا می شه\nوقتی که دستای تو\nخونه مون در می زنه\nدل من پشت دیوار\nاز خوشی پرپر می زنه\nتو می تونی غمامو خاک کنی\nگونه های خیسمو پاک کنی\nتو می تونی دلمو شاد کنی\nمنو از درد و غم آزاد کنی\nتو می تونی غمامو خاک کنی\nگونه های خیسمو پاک کنی",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Bb   Ab   Gm   Cm",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Bb   Ab   Gm   Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "Ab",
+                "col": 10
+              },
+              {
+                "name": "Gm",
+                "col": 15
+              },
+              {
+                "name": "Cm",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی جای خنده غم",
+            "source": "وقتی جای خنده غم"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "می شینه روی لبام",
+            "source": "می شینه روی لبام"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تشنه ی نوازشم",
+            "source": "تشنه ی نوازشم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Bb",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 11
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خسته از خستگیام",
+            "source": "خسته از  خستگیام"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی که دستای من",
+            "source": "وقتی که دستای من"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گرمی دستی می خواد",
+            "source": "گرمی دستی می خواد"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی یه لحظه خوشی",
+            "source": "وقتی یه لحظه خوشی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به سراغم نمیاد",
+            "source": "به سراغم نمیاد"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 11
+              },
+              {
+                "name": "Fm7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی غمامو خاک کنی",
+            "source": "تو می تونی غمامو خاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Fm7",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گونه های خیسمو پاک کنی",
+            "source": "گونه های خیسمو پاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb          Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی دلمو شاد کنی",
+            "source": "تو می تونی دلمو شاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb     Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو از درد و غم آزاد کنی",
+            "source": "منو از درد و غم آزاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Bb   Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "Fm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Bb   Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "Fm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Bb   Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "Fm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Bb   Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 5
+              },
+              {
+                "name": "Fm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ماه همیشه عاشقه",
+            "source": "ماه همیشه عاشقه"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو همیشه عاشقی",
+            "source": "تو همیشه عاشقی"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تویی که مسبب",
+            "source": "تویی که مسبب"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "لذت دقایقی",
+            "source": "لذت دقایقی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm7",
+            "placements": [
+              {
+                "name": "Fm7",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به تن مرده ی من",
+            "source": "به تن مرده ی من"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Gm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm7",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی جون بدی",
+            "source": "تو می تونی جون بدی"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به رگای خشک من",
+            "source": "به رگای خشک من"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm      Gm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm7",
+                "col": 8
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قطره قطره خون بدی",
+            "source": "قطره قطره خون بدی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Gm         Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی غمامو خاک کنی",
+            "source": "تو می تونی غمامو خاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Fm7",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گونه های خیسمو پاک کنی",
+            "source": "گونه های خیسمو پاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb          Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی دلمو شاد کنی",
+            "source": "تو می تونی دلمو شاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb     Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو از درد و غم آزاد کنی",
+            "source": "منو از درد و غم آزاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   Ab   Gm   Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 5
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm   Fm7   Ab   Cm   Bb   Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Fm7",
+                "col": 5
+              },
+              {
+                "name": "Ab",
+                "col": 11
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              },
+              {
+                "name": "Bb",
+                "col": 21
+              },
+              {
+                "name": "Fm7",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی که شب می رسه",
+            "source": "وقتی که شب می رسه"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آسمون سیاه می شه",
+            "source": "آسمون سیاه می شه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "غم و غصه تو دلم",
+            "source": "غم و غصه تو دلم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قد یه دنیا می شه",
+            "source": "قد یه دنیا می شه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وقتی که دستای تو",
+            "source": "وقتی که دستای تو"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "خونه مون در می زنه",
+            "source": "خونه مون در می زنه"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دل من پشت دیوار",
+            "source": "دل من پشت دیوار"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm            Bb",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "از خوشی پرپر می زنه",
+            "source": "از خوشی پرپر می زنه"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 11
+              },
+              {
+                "name": "Fm7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی غمامو خاک کنی",
+            "source": "تو می تونی غمامو خاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Fm7",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گونه های خیسمو پاک کنی",
+            "source": "گونه های خیسمو پاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb          Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی دلمو شاد کنی",
+            "source": "تو می تونی دلمو شاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm        Bb     Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 10
+              },
+              {
+                "name": "Fm7",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو از درد و غم آزاد کنی",
+            "source": "منو از درد و غم آزاد کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm         Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 11
+              },
+              {
+                "name": "Fm7",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو می تونی غمامو خاک کنی",
+            "source": "تو می تونی غمامو خاک کنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Bb        Fm7",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 9
+              },
+              {
+                "name": "Fm7",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "گونه های خیسمو پاک کنی",
+            "source": "گونه های خیسمو پاک کنی"
+          }
+        ],
+        "chordCount": 103,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T22:26:40.035Z"
     }
   ],
   "chordColors": {
