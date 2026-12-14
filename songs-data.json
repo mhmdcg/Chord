@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:26:42.450Z",
+  "updatedAt": "2026-12-14T22:27:31.068Z",
   "songs": [
     {
       "title": "خیال",
@@ -51110,6 +51110,321 @@
       "videoEndStillSeconds": 7,
       "chordColors": {},
       "createdAt": "2026-12-14T22:26:40.035Z"
+    },
+    {
+      "title": "چند سال",
+      "artist": "امشب بگذره",
+      "lyrics": "چیزی نمی تونم بگم، قراره از من بگذری\nچیزی نگو می فهممت، باید از این خونه بری\nچند سال از امشب بگذره، تا من فراموشت کنم\nتا با یه دریا تو خودم، خاموشه خاموشت کنم\nتنهاییامو بعد از این، با قلب کی قسمت کنم؟\nواسه فراموش کردنت، باید به چی عادت کنم؟\nتو باید از من رد بشی، من باید از تو بگذرم\nکاری نمی تونم کنم، باید بیوفتی از سرم\nبعد از تو باید با خودم، تنهای تنها سر کنم\nیک عمر باید بگذره، تا امشبو باور کنم\nچند سال از امشب بگذره، تا من فراموشت کنم\nتا با یه دریا تو خودم، خاموشه خاموشت کنم\nچند سال از امشب بگذره، با من یکی همخونه شه\nاحساسِ امروزم به تو، تنها یه شب وارونه شه",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Bbm                        Ebm       ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 0
+              },
+              {
+                "name": "Ebm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چیزی نمی تونم بگم، قراره از من بگذری",
+            "source": "چیزی نمی تونم بگم، قراره از من بگذری"
+          },
+          {
+            "kind": "chords",
+            "source": "          Abm                        Db           ",
+            "placements": [
+              {
+                "name": "Abm",
+                "col": 10
+              },
+              {
+                "name": "Db",
+                "col": 37
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چیزی نگو می فهممت، باید از این خونه بری",
+            "source": "چیزی نگو می فهممت، باید از این خونه بری"
+          },
+          {
+            "kind": "chords",
+            "source": "                   Bbm                  Ebm              ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 19
+              },
+              {
+                "name": "Ebm",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند سال از امشب بگذره، تا من فراموشت کنم",
+            "source": "چند سال از امشب بگذره، تا من فراموشت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "           Abm                        Db              ",
+            "placements": [
+              {
+                "name": "Abm",
+                "col": 11
+              },
+              {
+                "name": "Db",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تا با یه دریا تو خودم، خاموشه خاموشت کنم",
+            "source": "تا با یه دریا تو خودم، خاموشه خاموشت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "        Abm           Bbm                    Ebm        ",
+            "placements": [
+              {
+                "name": "Abm",
+                "col": 8
+              },
+              {
+                "name": "Bbm",
+                "col": 22
+              },
+              {
+                "name": "Ebm",
+                "col": 45
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تنهاییامو بعد از این، با قلب کی قسمت کنم؟",
+            "source": "تنهاییامو بعد از این، با قلب کی قسمت کنم؟"
+          },
+          {
+            "kind": "chords",
+            "source": "            Ebm          Bbm                   Abm      ",
+            "placements": [
+              {
+                "name": "Ebm",
+                "col": 12
+              },
+              {
+                "name": "Bbm",
+                "col": 25
+              },
+              {
+                "name": "Abm",
+                "col": 47
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "واسه فراموش کردنت، باید به چی عادت کنم؟",
+            "source": "واسه فراموش کردنت، باید به چی عادت کنم؟"
+          },
+          {
+            "kind": "blank"
+          },
+          {
+            "kind": "chords",
+            "source": "            Bbm                     Ebm            ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 12
+              },
+              {
+                "name": "Ebm",
+                "col": 36
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو باید از من رد بشی، من باید از تو بگذرم",
+            "source": "تو باید از من رد بشی، من باید از تو بگذرم"
+          },
+          {
+            "kind": "chords",
+            "source": "        Db                  Abm             ",
+            "placements": [
+              {
+                "name": "Db",
+                "col": 8
+              },
+              {
+                "name": "Abm",
+                "col": 28
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کاری نمی تونم کنم، باید بیوفتی از سرم",
+            "source": "کاری نمی تونم کنم، باید بیوفتی از سرم"
+          },
+          {
+            "kind": "chords",
+            "source": "           Db                      B             ",
+            "placements": [
+              {
+                "name": "Db",
+                "col": 11
+              },
+              {
+                "name": "B",
+                "col": 35
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بعد از تو باید با خودم، تنهای تنها سر کنم",
+            "source": "بعد از تو باید با خودم، تنهای تنها سر کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "     Abm                      Bbm        ",
+            "placements": [
+              {
+                "name": "Abm",
+                "col": 5
+              },
+              {
+                "name": "Bbm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یک عمر باید بگذره، تا امشبو باور کنم",
+            "source": "یک عمر باید بگذره، تا امشبو باور کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "                  Bbm                   Ebm          ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 18
+              },
+              {
+                "name": "Ebm",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند سال از امشب بگذره، تا من فراموشت کنم",
+            "source": "چند سال از امشب بگذره، تا من فراموشت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "           Abm                       Db         ",
+            "placements": [
+              {
+                "name": "Abm",
+                "col": 11
+              },
+              {
+                "name": "Db",
+                "col": 37
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تا با یه دریا تو خودم، خاموشه خاموشت کنم",
+            "source": "تا با یه دریا تو خودم، خاموشه خاموشت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "                  Bbm                   Ebm              ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 18
+              },
+              {
+                "name": "Ebm",
+                "col": 40
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چند سال از امشب بگذره، با من یکی همخونه شه",
+            "source": "چند سال از امشب بگذره، با من یکی همخونه شه"
+          },
+          {
+            "kind": "chords",
+            "source": "              Ebm Abm Db            Abm                    Db",
+            "placements": [
+              {
+                "name": "Ebm",
+                "col": 14
+              },
+              {
+                "name": "Abm",
+                "col": 18
+              },
+              {
+                "name": "Db",
+                "col": 22
+              },
+              {
+                "name": "Abm",
+                "col": 36
+              },
+              {
+                "name": "Db",
+                "col": 59
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "احساسِ امروزم به تو، تنها یه شب وارونه شه",
+            "source": "احساسِ امروزم به تو، تنها یه شب وارونه شه"
+          }
+        ],
+        "chordCount": 33,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-14T22:27:29.885Z"
     }
   ],
   "chordColors": {
