@@ -99,6 +99,8 @@ class ChordAnnotatorApp {
         };
         this.githubSha = null;
         this.localUpdatedAt = null;
+        this.knownSongKeys = new Set();
+        this.songBaselines = {};
         this.githubPushTimer = null;
         this.githubPushInFlight = false;
         this.githubPushQueued = false;
@@ -1547,7 +1549,8 @@ class ChordAnnotatorApp {
             videoStillSeconds: 7,
             videoEndStillSeconds: 7,
             chordColors: {},
-            createdAt: new Date().toISOString()
+            createdAt: new Date().toISOString(),
+            id: SongSync.createSongId()
         };
 
         document.getElementById('editorTitle').textContent = 'New Song';
@@ -6396,6 +6399,7 @@ class ChordAnnotatorApp {
         } catch (e) {
             console.error('Error loading data:', e);
         }
+        this.loadSyncMemory();
     }
 
     saveLocalCache() {
@@ -6409,6 +6413,7 @@ class ChordAnnotatorApp {
 
     saveData() {
         this.localUpdatedAt = new Date().toISOString();
+        this.noteLocalSongKeys();
         this.saveLocalCache();
         this.scheduleGithubPush();
     }
@@ -6527,6 +6532,77 @@ class ChordAnnotatorApp {
         return new TextDecoder().decode(bytes);
     }
 
+    loadSyncMemory() {
+        let stored = null;
+        try {
+            stored = JSON.parse(localStorage.getItem('chordAnnotatorSyncMemory') || 'null');
+        } catch (e) {
+            stored = null;
+        }
+        if (stored && Array.isArray(stored.knownKeys) && stored.baselines && typeof stored.baselines === 'object') {
+            this.knownSongKeys = new Set(stored.knownKeys);
+            this.songBaselines = stored.baselines;
+            return;
+        }
+        this.knownSongKeys = new Set();
+        this.songBaselines = {};
+        this.songs.forEach((song) => {
+            const key = SongSync.songKey(song);
+            if (!key) return;
+            this.knownSongKeys.add(key);
+            this.songBaselines[key] = SongSync.songSignature(song);
+        });
+        this.persistSyncMemory();
+    }
+
+    persistSyncMemory() {
+        try {
+            localStorage.setItem('chordAnnotatorSyncMemory', JSON.stringify({
+                knownKeys: Array.from(this.knownSongKeys),
+                baselines: this.songBaselines
+            }));
+        } catch (e) {
+            console.error('Error saving sync memory:', e);
+        }
+    }
+
+    noteLocalSongKeys() {
+        this.songs.forEach((song) => {
+            const key = SongSync.songKey(song);
+            if (key) this.knownSongKeys.add(key);
+        });
+        this.persistSyncMemory();
+    }
+
+    rememberMergedSongs(songs, baselineUpdates) {
+        if (baselineUpdates) Object.assign(this.songBaselines, baselineUpdates);
+        (songs || []).forEach((song) => {
+            const key = SongSync.songKey(song);
+            if (key) this.knownSongKeys.add(key);
+        });
+        this.persistSyncMemory();
+    }
+
+    markLibrarySynced(songs) {
+        (songs || []).forEach((song) => {
+            const key = SongSync.songKey(song);
+            if (!key) return;
+            this.knownSongKeys.add(key);
+            this.songBaselines[key] = SongSync.songSignature(song);
+        });
+        this.persistSyncMemory();
+    }
+
+    adoptMergedLibrary(songs, chordColors, nextColorIndex, baselineUpdates) {
+        this.songs = songs;
+        this.chordColors = chordColors;
+        this.nextColorIndex = nextColorIndex;
+        this.rememberMergedSongs(songs, baselineUpdates);
+        this.saveLocalCache();
+        if (this.currentView === 'songList') this.renderSongList();
+        if (this.currentView === 'live') this.populateLiveSongSelect();
+    }
+
     async fetchGithubData(requireAuth = false) {
         try {
             const response = await fetch(this.githubContentsUrl(), {
@@ -6541,7 +6617,8 @@ class ChordAnnotatorApp {
                 throw new Error(await this.readGithubError(response));
             }
             const payload = await response.json();
-            const parsed = JSON.parse(this.decodeBase64(payload.content));
+            const text = await this.githubFileText(payload, this.github.branch);
+            const parsed = JSON.parse(text);
             return { data: parsed, sha: payload.sha };
         } catch (error) {
             if (requireAuth) {
@@ -6549,6 +6626,23 @@ class ChordAnnotatorApp {
             }
             return this.fetchStaticSongsFile();
         }
+    }
+
+    async githubFileText(payload, ref) {
+        if (payload && payload.content && payload.encoding !== 'none') {
+            return this.decodeBase64(payload.content);
+        }
+        const { owner, repo, path } = this.github;
+        const headers = this.githubGetHeaders();
+        headers.Accept = 'application/vnd.github.raw+json';
+        const response = await fetch(
+            `https://api.github.com/repos/${owner}/${repo}/contents/${path}?ref=${encodeURIComponent(ref)}`,
+            { headers }
+        );
+        if (!response.ok) {
+            throw new Error(await this.readGithubError(response));
+        }
+        return response.text();
     }
 
     async fetchStaticSongsFile() {
@@ -6565,25 +6659,35 @@ class ChordAnnotatorApp {
         try {
             const { data, sha } = await this.fetchGithubData();
             this.githubSha = sha;
-            const githubTime = Date.parse(data && data.updatedAt ? data.updatedAt : 0) || 0;
-            const localTime = Date.parse(this.localUpdatedAt || 0) || 0;
-            const githubSongs = data && Array.isArray(data.songs) ? data.songs : [];
-            const hasGithub = githubSongs.length > 0;
-            const hasLocal = this.songs.length > 0;
-
-            if (hasGithub && (!hasLocal || githubTime >= localTime)) {
-                this.applyData(data);
-                this.saveLocalCache();
-            } else if (hasLocal && this.getGithubToken() && (!hasGithub || localTime > githubTime)) {
+            const remoteSongs = data && Array.isArray(data.songs) ? data.songs : [];
+            const merged = SongSync.mergeSongLists(
+                remoteSongs,
+                this.songs,
+                this.knownSongKeys,
+                this.songBaselines
+            );
+            const chordColors = SongSync.mergeChordColors(data && data.chordColors, this.chordColors);
+            const nextColorIndex = Math.max(
+                Number(data && data.nextColorIndex) || 0,
+                Number(this.nextColorIndex) || 0
+            );
+            this.adoptMergedLibrary(merged.songs, chordColors, nextColorIndex, merged.baselineUpdates);
+            const remoteSig = SongSync.librarySignature(
+                remoteSongs,
+                data && data.chordColors,
+                data && data.nextColorIndex
+            );
+            const mergedSig = SongSync.librarySignature(merged.songs, chordColors, nextColorIndex);
+            if (mergedSig === remoteSig) {
+                this.markLibrarySynced(merged.songs);
+                this.syncState = this.getGithubToken() ? 'ok' : 'needs-token';
+                this.updateSyncBanner();
+            } else if (this.getGithubToken()) {
                 this.scheduleGithubPush();
-            } else if (hasGithub && !hasLocal) {
-                this.applyData(data);
-                this.saveLocalCache();
+            } else {
+                this.syncState = 'needs-token';
+                this.updateSyncBanner();
             }
-
-            this.syncState = this.getGithubToken() ? 'ok' : 'needs-token';
-            this.renderSongList();
-            this.updateSyncBanner();
         } catch (error) {
             console.error('GitHub sync error:', error);
             this.syncState = this.songs.length ? 'offline' : 'error';
@@ -6618,31 +6722,34 @@ class ChordAnnotatorApp {
         }, 1500);
     }
 
-    async fetchRemoteBlobSha() {
+    async fetchRemoteLibrary() {
         const { owner, repo, path, branch } = this.github;
         const headers = this.githubGetHeaders();
+        const empty = { songs: [], chordColors: {}, nextColorIndex: 0 };
         const refRes = await fetch(
             `https://api.github.com/repos/${owner}/${repo}/git/ref/heads/${encodeURIComponent(branch)}`,
             { headers }
         );
-        if (refRes.status === 404) return null;
+        if (refRes.status === 404) return { sha: null, data: empty };
         if (!refRes.ok) {
             throw new Error(await this.readGithubError(refRes));
         }
         const ref = await refRes.json();
         const commitSha = ref.object && ref.object.sha;
-        if (!commitSha) return null;
+        if (!commitSha) return { sha: null, data: empty };
 
         const fileRes = await fetch(
             `https://api.github.com/repos/${owner}/${repo}/contents/${path}?ref=${encodeURIComponent(commitSha)}`,
             { headers: this.githubGetHeaders() }
         );
-        if (fileRes.status === 404) return null;
+        if (fileRes.status === 404) return { sha: null, data: empty };
         if (!fileRes.ok) {
             throw new Error(await this.readGithubError(fileRes));
         }
         const file = await fileRes.json();
-        return file.sha || null;
+        const text = await this.githubFileText(file, commitSha);
+        const data = JSON.parse(text);
+        return { sha: file.sha || null, data };
     }
 
     async pushToGithub() {
@@ -6663,18 +6770,50 @@ class ChordAnnotatorApp {
             let lastError = null;
 
             for (let attempt = 0; attempt < 5; attempt++) {
-                const payload = this.encodeBase64(JSON.stringify(this.getDataPayload(), null, 2));
-                const sha = await this.fetchRemoteBlobSha();
-                this.githubSha = sha;
+                const remote = await this.fetchRemoteLibrary();
+                const remoteSongs = remote.data && Array.isArray(remote.data.songs) ? remote.data.songs : [];
+                const merged = SongSync.mergeSongLists(
+                    remoteSongs,
+                    this.songs,
+                    this.knownSongKeys,
+                    this.songBaselines
+                );
+                const chordColors = SongSync.mergeChordColors(
+                    remote.data && remote.data.chordColors,
+                    this.chordColors
+                );
+                const nextColorIndex = Math.max(
+                    Number(remote.data && remote.data.nextColorIndex) || 0,
+                    Number(this.nextColorIndex) || 0
+                );
+                this.githubSha = remote.sha;
+                this.adoptMergedLibrary(merged.songs, chordColors, nextColorIndex, merged.baselineUpdates);
 
+                const remoteSig = SongSync.librarySignature(
+                    remoteSongs,
+                    remote.data && remote.data.chordColors,
+                    remote.data && remote.data.nextColorIndex
+                );
+                const mergedSig = SongSync.librarySignature(merged.songs, chordColors, nextColorIndex);
+                if (mergedSig === remoteSig) {
+                    this.markLibrarySynced(merged.songs);
+                    this.syncState = 'ok';
+                    this.updateSyncBanner();
+                    return;
+                }
+
+                const payload = this.encodeBase64(JSON.stringify({
+                    updatedAt: new Date().toISOString(),
+                    songs: merged.songs,
+                    chordColors,
+                    nextColorIndex
+                }, null, 2));
                 const body = {
                     message: 'Update songs',
                     content: payload,
                     branch: this.github.branch
                 };
-                if (sha) {
-                    body.sha = sha;
-                }
+                if (remote.sha) body.sha = remote.sha;
 
                 const response = await fetch(this.githubWriteUrl(), {
                     method: 'PUT',
@@ -6688,6 +6827,7 @@ class ChordAnnotatorApp {
                 if (response.ok) {
                     const saved = await response.json();
                     this.githubSha = saved.content && saved.content.sha;
+                    this.markLibrarySynced(merged.songs);
                     this.syncState = 'ok';
                     this.updateSyncBanner();
                     return;
@@ -6883,7 +7023,8 @@ class ChordAnnotatorApp {
             videoStillSeconds: 7,
             videoEndStillSeconds: 7,
             chordColors: {},
-            createdAt: new Date().toISOString()
+            createdAt: new Date().toISOString(),
+            id: SongSync.createSongId()
         };
     }
 
@@ -7244,7 +7385,8 @@ class ChordAnnotatorApp {
             videoStillSeconds: 7,
             videoEndStillSeconds: 7,
             chordColors: {},
-            createdAt: new Date().toISOString()
+            createdAt: new Date().toISOString(),
+            id: SongSync.createSongId()
         };
     }
 
