@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:38:50.386Z",
+  "updatedAt": "2026-12-16T19:32:41.111Z",
   "songs": [
     {
       "title": "خیال",
@@ -50206,7 +50206,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-12-14T20:06:46.075Z"
+      "createdAt": "2026-12-14T20:06:46.075Z",
+      "scaleId": "minor:Cm"
     },
     {
       "title": "تو میتونی",
