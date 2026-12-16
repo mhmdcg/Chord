@@ -444,6 +444,13 @@ body:has(#liveView.active) {
     display: none;
 }
 
+/* Keep meta controls available in live fullscreen so the hide-chords button can show on sheet songs. */
+#liveView.is-fullscreen .lyrics-display.is-sheet.is-live .lyrics-meta-controls,
+#liveView:fullscreen .lyrics-display.is-sheet.is-live .lyrics-meta-controls,
+body.live-fullscreen .lyrics-display.is-sheet.is-live .lyrics-meta-controls {
+    display: flex;
+}
+
 /* Song List */
 .song-filter {
     display: flex;
@@ -2671,7 +2678,10 @@ body.live-fullscreen {
 }
 
 .lyrics-display.hide-chords .chord-label,
-.lyrics-display.hide-chords .lyric-section-fill {
+.lyrics-display.hide-chords .lyric-section-fill,
+.lyrics-display.hide-chords .link-chord-line,
+.lyrics-display.hide-chords .link-chord,
+.lyrics-display.hide-chords .link-tick {
     display: none !important;
 }
 
