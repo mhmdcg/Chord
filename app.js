@@ -7227,6 +7227,7 @@ class ChordAnnotatorApp {
             display.classList.toggle('rtl', right);
         }
         this.updateLyricsHeading();
+        this.applyLyricVisibility();
         const sectionOverlay = document.getElementById('lyricSectionOverlay');
         const splitOverlay = document.getElementById('lyricSplitOverlay');
         if (sectionOverlay) sectionOverlay.replaceChildren();
