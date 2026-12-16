@@ -440,6 +440,17 @@
                     <div id="lyricsDisplay" class="lyrics-display">
                     <div class="lyrics-meta">
                         <div class="lyrics-meta-controls">
+                            <button type="button" id="liveHideChordsBtn" class="live-hide-chords-btn" aria-pressed="true" aria-label="Hide chords" title="Hide chords" hidden>
+                                <svg class="icon-chords-on" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                <svg class="icon-chords-off" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M4 4l16 16"/>
+                                </svg>
+                            </button>
                             <span id="previewScaleChip" class="export-meta-chip" hidden></span>
                             <span id="previewTimeChip" class="export-meta-chip">4/4</span>
                             <span id="previewTempoChip" class="export-meta-chip export-meta-tempo">

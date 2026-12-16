@@ -182,6 +182,7 @@ class ChordAnnotatorApp {
             if (Number.isFinite(speed)) this.liveAutoScrollSpeed = speed;
         });
         document.getElementById('liveFullscreenBtn').addEventListener('click', () => this.toggleLiveFullscreen());
+        document.getElementById('liveHideChordsBtn').addEventListener('click', () => this.toggleLyricLayer('chords'));
         document.getElementById('livePianoBtn').addEventListener('click', () => this.openLivePiano());
         this.bindLiveScalePicker();
         document.getElementById('closeLivePianoBtn').addEventListener('click', () => this.closeLivePiano());
@@ -1509,7 +1510,20 @@ class ChordAnnotatorApp {
         document.getElementById('liveView')?.classList.toggle('is-fullscreen', on);
         document.body.classList.toggle('live-fullscreen', on);
         this.updateLiveFullscreenButton();
+        this.updateLiveHideChordsButton();
         requestAnimationFrame(() => this.positionLyricOverlays());
+    }
+
+    updateLiveHideChordsButton() {
+        const btn = document.getElementById('liveHideChordsBtn');
+        if (!btn) return;
+        const show = this.liveMode && this.liveFullscreen;
+        btn.hidden = !show;
+        const chordsVisible = !this.lyricLayerHidden('chords');
+        btn.setAttribute('aria-pressed', chordsVisible ? 'true' : 'false');
+        btn.classList.toggle('is-off', !chordsVisible);
+        btn.setAttribute('aria-label', chordsVisible ? 'Hide chords' : 'Show chords');
+        btn.title = chordsVisible ? 'Hide chords' : 'Show chords';
     }
 
     syncLiveFullscreenFromBrowser() {
@@ -1835,6 +1849,7 @@ class ChordAnnotatorApp {
         sync('toggleChordsVisBtn', !this.lyricLayerHidden('chords'));
         sync('toggleSplitsVisBtn', !this.lyricLayerHidden('splits'));
         sync('toggleDownbeatsVisBtn', !this.lyricLayerHidden('downbeats'));
+        this.updateLiveHideChordsButton();
     }
 
     renderAnnotationView() {
