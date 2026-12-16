@@ -1497,6 +1497,73 @@ body:has(#liveView.active) {
     color: var(--primary);
 }
 
+.live-hide-chords-btn {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--background);
+    color: var(--text);
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.live-hide-chords-btn[hidden] {
+    display: none !important;
+}
+
+#liveView.is-fullscreen .live-hide-chords-btn:not([hidden]),
+#liveView:fullscreen .live-hide-chords-btn:not([hidden]),
+body.live-fullscreen .live-hide-chords-btn:not([hidden]) {
+    display: inline-flex;
+}
+
+.live-hide-chords-btn svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.live-hide-chords-btn .icon-chords-off {
+    display: none;
+}
+
+.live-hide-chords-btn[aria-pressed="false"],
+.live-hide-chords-btn.is-off {
+    color: var(--text-light);
+    opacity: 0.78;
+}
+
+.live-hide-chords-btn[aria-pressed="false"] .icon-chords-on,
+.live-hide-chords-btn.is-off .icon-chords-on {
+    display: none;
+}
+
+.live-hide-chords-btn[aria-pressed="false"] .icon-chords-off,
+.live-hide-chords-btn.is-off .icon-chords-off {
+    display: block;
+}
+
+.live-hide-chords-btn:hover {
+    color: var(--primary);
+}
+
+.lyrics-display.theme-dark .live-hide-chords-btn {
+    background: #000;
+    color: #fff;
+    border-color: #fff;
+}
+
+#liveView.is-fullscreen .lyrics-display.is-live .export-meta-chip,
+#liveView:fullscreen .lyrics-display.is-live .export-meta-chip,
+body.live-fullscreen .lyrics-display.is-live .export-meta-chip {
+    display: none;
+}
+
 #liveView.is-fullscreen .live-header,
 #liveView:fullscreen .live-header,
 #liveView.is-fullscreen .live-song-picker,
