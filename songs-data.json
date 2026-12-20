@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:56:37.299Z",
+  "updatedAt": "2026-12-20T22:57:05.251Z",
   "songs": [
     {
       "title": "خیال",
@@ -6220,7 +6220,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-10-31T12:54:36.312Z"
+      "createdAt": "2026-10-31T12:54:36.312Z",
+      "favorite": true
     },
     {
       "title": "فرنگیس",
