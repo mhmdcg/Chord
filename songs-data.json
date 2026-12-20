@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:03:26.732Z",
+  "updatedAt": "2026-12-20T23:03:48.647Z",
   "songs": [
     {
       "title": "خیال",
@@ -31903,7 +31903,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-11-11T22:28:42.543Z"
+      "createdAt": "2026-11-11T22:28:42.543Z",
+      "easySemitones": -2
     },
     {
       "title": "زمونه",
