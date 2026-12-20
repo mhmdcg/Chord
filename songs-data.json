@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:01:31.787Z",
+  "updatedAt": "2026-12-20T23:03:26.732Z",
   "songs": [
     {
       "title": "خیال",
@@ -33003,7 +33003,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-11-11T22:29:42.476Z"
+      "createdAt": "2026-11-11T22:29:42.476Z",
+      "favorite": true
     },
     {
       "title": "قصه ی من",
