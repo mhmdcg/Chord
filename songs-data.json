@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:58:34.079Z",
+  "updatedAt": "2026-12-20T23:00:22.983Z",
   "songs": [
     {
       "title": "خیال",
@@ -43927,7 +43927,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-11-27T21:09:15.326Z"
+      "createdAt": "2026-11-27T21:09:15.326Z",
+      "easySemitones": -4
     },
     {
       "title": "فریاد انتظار",
