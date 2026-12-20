@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:44:14.013Z",
+  "updatedAt": "2026-12-20T22:48:01.842Z",
   "songs": [
     {
       "title": "خیال",
@@ -48925,7 +48925,8 @@
       "videoStillSeconds": 7,
       "videoEndStillSeconds": 7,
       "chordColors": {},
-      "createdAt": "2026-12-14T19:35:44.589Z"
+      "createdAt": "2026-12-14T19:35:44.589Z",
+      "easySemitones": -3
     },
     {
       "title": "ای عشق",
