@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:00:22.983Z",
+  "updatedAt": "2026-12-20T23:01:31.787Z",
   "songs": [
     {
       "title": "خیال",
@@ -36380,7 +36380,8 @@
       "videoEndStillSeconds": 7,
       "chordColors": {},
       "createdAt": "2026-11-13T22:58:27.158Z",
-      "favorite": true
+      "favorite": true,
+      "easySemitones": -2
     },
     {
       "title": "آخرین نامه",
