@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:57:05.251Z",
+  "updatedAt": "2026-12-20T22:57:59.267Z",
   "songs": [
     {
       "title": "خیال",
@@ -15022,7 +15022,8 @@
       "videoEndStillSeconds": 7,
       "chordColors": {},
       "createdAt": "2026-10-31T22:36:15.559Z",
-      "easySemitones": 0
+      "easySemitones": 0,
+      "favorite": true
     },
     {
       "title": "دهاتی",
