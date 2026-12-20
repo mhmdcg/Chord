@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:54:28.033Z",
+  "updatedAt": "2026-12-20T22:54:46.909Z",
   "songs": [
     {
       "title": "خیال",
@@ -52490,7 +52490,8 @@
       "chordColors": {},
       "createdAt": "2026-12-20T22:49:18.612Z",
       "id": "s-mxwfufbo-a50urdvl",
-      "easySemitones": 1
+      "easySemitones": 1,
+      "favorite": true
     }
   ],
   "chordColors": {
