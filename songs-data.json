@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:54:46.909Z",
+  "updatedAt": "2026-12-20T22:55:20.626Z",
   "songs": [
     {
       "title": "خیال",
@@ -1889,7 +1889,8 @@
         "G"
       ],
       "scaleMode": "minor",
-      "hideSplits": true
+      "hideSplits": true,
+      "favorite": true
     },
     {
       "title": "سوغاتی",
