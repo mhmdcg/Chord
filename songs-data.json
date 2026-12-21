@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:01:20.008Z",
+  "updatedAt": "2026-12-21T15:02:32.978Z",
   "songs": [
     {
       "title": "خیال",
@@ -44569,7 +44569,7 @@
       "chordColors": {},
       "createdAt": "2026-11-27T21:13:51.186Z",
       "favorite": true,
-      "scaleId": "minor:Cm"
+      "scaleId": "harmonic-minor:Cm"
     },
     {
       "title": "بارون دلم خواست",
