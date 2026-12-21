@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:59:44.364Z",
+  "updatedAt": "2026-12-21T15:00:46.699Z",
   "songs": [
     {
       "title": "خیال",
@@ -5297,7 +5297,8 @@
       "chordColors": {},
       "createdAt": "2026-10-31T12:53:27.728Z",
       "easySemitones": -2,
-      "favorite": true
+      "favorite": true,
+      "scaleId": "minor:Bm"
     },
     {
       "title": "مستی",
