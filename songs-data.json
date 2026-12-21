@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:02:32.978Z",
+  "updatedAt": "2026-12-21T15:05:33.022Z",
   "songs": [
     {
       "title": "خیال",
@@ -52504,6 +52504,339 @@
       "easySemitones": 1,
       "favorite": true,
       "scaleId": "minor:C#m"
+    },
+    {
+      "title": "شب طولانی",
+      "artist": "علی مولایی",
+      "lyrics": "یه شب طولانی کنار اونایی\nکه دوسشون داری و دوست دارنو تو خوشحالی\nجای چند تا مسافر قدیمی پیشه ما خالی\nآخ تو شب یلدای منی دیوونه ی دوست داشتنی\nلبای تو رنگ اناره و هندونه شیرینیش کم یاره پیشه\nبوسه های تو که غم نداره غم نداره غم نداره\nتو مثله بارونی تو دله مهمونی\nدلمو دلمو دلم میمیره واسه تو که جونی\nتو این شبه یلدا که نمیشه فردا\nدلمو دلمو دلم میره با تو تا ته رویا",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "C  Db  Fm       C Db    Fm",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 3
+              },
+              {
+                "name": "Fm",
+                "col": 7
+              },
+              {
+                "name": "C",
+                "col": 16
+              },
+              {
+                "name": "Db",
+                "col": 18
+              },
+              {
+                "name": "Fm",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یه شب طولانی کنار اونایی",
+            "source": "یه شب طولانی         کنار اونایی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm  Db           C                Db       Bbm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 4
+              },
+              {
+                "name": "C",
+                "col": 17
+              },
+              {
+                "name": "Db",
+                "col": 34
+              },
+              {
+                "name": "Bbm",
+                "col": 43
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که دوسشون داری و دوست دارنو تو خوشحالی",
+            "source": "که دوسشون داری و دوست دارنو تو خوشحالی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm  Db           C       Db    Bbm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 4
+              },
+              {
+                "name": "C",
+                "col": 17
+              },
+              {
+                "name": "Db",
+                "col": 25
+              },
+              {
+                "name": "Bbm",
+                "col": 31
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "جای چند تا مسافر قدیمی پیشه ما خالی",
+            "source": "جای چند تا مسافر قدیمی پیشه ما خالی"
+          },
+          {
+            "kind": "chords",
+            "source": "C  Db             Fm       C   Db        Fm",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 3
+              },
+              {
+                "name": "Fm",
+                "col": 18
+              },
+              {
+                "name": "C",
+                "col": 27
+              },
+              {
+                "name": "Db",
+                "col": 31
+              },
+              {
+                "name": "Fm",
+                "col": 41
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آخ تو شب یلدای منی دیوونه ی دوست داشتنی",
+            "source": "آخ تو شب یلدای منی       دیوونه ی دوست داشتنی"
+          },
+          {
+            "kind": "chords",
+            "source": "Bbm     C                  Bbm   ",
+            "placements": [
+              {
+                "name": "Bbm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 8
+              },
+              {
+                "name": "Bbm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "لبای تو رنگ اناره و هندونه شیرینیش کم یاره پیشه",
+            "source": "لبای تو رنگ اناره و هندونه شیرینیش کم یاره پیشه"
+          },
+          {
+            "kind": "chords",
+            "source": "C  Db    Bbm      Fm                  Db ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 3
+              },
+              {
+                "name": "Bbm",
+                "col": 9
+              },
+              {
+                "name": "Fm",
+                "col": 18
+              },
+              {
+                "name": "Db",
+                "col": 38
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بوسه های تو که غم نداره غم نداره غم نداره",
+            "source": "بوسه های تو که غم نداره غم نداره غم نداره"
+          },
+          {
+            "kind": "chords",
+            "source": " Fm        C     Bbm    Fm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 1
+              },
+              {
+                "name": "C",
+                "col": 11
+              },
+              {
+                "name": "Bbm",
+                "col": 17
+              },
+              {
+                "name": "Fm",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو مثله بارونی تو دله مهمونی",
+            "source": "تو مثله بارونی     تو دله مهمونی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm             C      Bbm   Fm  Bbm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 15
+              },
+              {
+                "name": "Bbm",
+                "col": 22
+              },
+              {
+                "name": "Fm",
+                "col": 28
+              },
+              {
+                "name": "Bbm",
+                "col": 32
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلمو دلمو دلم میمیره واسه تو که جونی",
+            "source": "دلمو    دلمو    دلم میمیره واسه تو که جونی"
+          },
+          {
+            "kind": "chords",
+            "source": " C   Db   Fm       Bbm",
+            "placements": [
+              {
+                "name": "C",
+                "col": 1
+              },
+              {
+                "name": "Db",
+                "col": 5
+              },
+              {
+                "name": "Fm",
+                "col": 10
+              },
+              {
+                "name": "Bbm",
+                "col": 19
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو این شبه یلدا که نمیشه فردا",
+            "source": "تو این شبه یلدا که نمیشه فردا"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm Db         C       C   Fm  Bbm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Db",
+                "col": 3
+              },
+              {
+                "name": "C",
+                "col": 14
+              },
+              {
+                "name": "C",
+                "col": 22
+              },
+              {
+                "name": "Fm",
+                "col": 26
+              },
+              {
+                "name": "Bbm",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلمو دلمو دلم میره با تو تا ته رویا",
+            "source": " دلمو    دلمو   دلم میره با تو تا ته رویا"
+          }
+        ],
+        "chordCount": 49,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-21T15:05:25.312Z",
+      "id": "s-mxxeppog-8yy5eh6b"
     }
   ],
   "chordColors": {
