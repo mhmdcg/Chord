@@ -1357,6 +1357,32 @@ body.live-fullscreen .lyrics-display.is-sheet.is-live .lyrics-meta-controls {
     opacity: 0.55;
 }
 
+.live-scale-find-btn {
+    flex-shrink: 0;
+    min-width: 52px;
+    height: 44px;
+    align-self: center;
+    padding: 0 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.live-scale-find-btn:hover:not(:disabled) {
+    background: var(--background);
+    color: var(--primary);
+}
+
+.live-scale-find-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
 .live-scale-list {
     position: absolute;
     z-index: 40;

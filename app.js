@@ -638,22 +638,17 @@ class ChordAnnotatorApp {
         this.renderLiveChordList();
     }
 
-    liveUniqueChordNames() {
+    liveChordSequence() {
         const song = this.currentSong;
         if (!this.liveMode || !song) return [];
         const sheet = song.sheet && Array.isArray(song.sheet.lines);
         const steps = sheet ? (this.liveTransposeOffset || 0) : 0;
-        const seen = new Set();
         const names = [];
         const add = (raw) => {
             String(raw || '').split(/\s+/).forEach((part) => {
                 const original = part.trim();
                 if (!original) return;
-                const shown = steps ? (MusicTheory.transposeChordName(original, steps) || original) : original;
-                const key = shown.toLowerCase();
-                if (seen.has(key)) return;
-                seen.add(key);
-                names.push(shown);
+                names.push(steps ? (MusicTheory.transposeChordName(original, steps) || original) : original);
             });
         };
         if (sheet) {
@@ -666,6 +661,20 @@ class ChordAnnotatorApp {
                 .sort((a, b) => (a.start || 0) - (b.start || 0))
                 .forEach((annotation) => add(annotation.chord));
         }
+        return names;
+    }
+
+    liveUniqueChordNames() {
+        const song = this.currentSong;
+        if (!this.liveMode || !song) return [];
+        const seen = new Set();
+        const names = [];
+        this.liveChordSequence().forEach((shown) => {
+            const key = shown.toLowerCase();
+            if (seen.has(key)) return;
+            seen.add(key);
+            names.push(shown);
+        });
         return names;
     }
 
@@ -1066,6 +1075,7 @@ class ChordAnnotatorApp {
     syncLiveScaleField(forceValue) {
         const input = document.getElementById('liveScaleSearch');
         const button = document.getElementById('liveScalePianoBtn');
+        const findBtn = document.getElementById('liveScaleFindBtn');
         const hasSong = this.liveMode && !!this.currentSong;
         const scale = hasSong ? this.songTheoryScale() : null;
         if (input) {
@@ -1077,6 +1087,7 @@ class ChordAnnotatorApp {
             }
         }
         if (button) button.disabled = !scale;
+        if (findBtn) findBtn.disabled = !hasSong || !this.liveChordSequence().length;
         if (this.liveScalePianoOpen && !scale) this.closeLiveScalePiano();
         else if (this.liveScalePianoOpen) this.renderLiveScalePiano();
     }
@@ -1085,6 +1096,7 @@ class ChordAnnotatorApp {
         const input = document.getElementById('liveScaleSearch');
         const list = document.getElementById('liveScaleList');
         const button = document.getElementById('liveScalePianoBtn');
+        const findBtn = document.getElementById('liveScaleFindBtn');
         if (!input || !list) return;
         input.addEventListener('focus', () => this.openLiveScaleList());
         input.addEventListener('input', () => {
@@ -1099,6 +1111,7 @@ class ChordAnnotatorApp {
         });
         list.addEventListener('mousedown', (event) => event.preventDefault());
         button?.addEventListener('click', () => this.openLiveScalePiano());
+        findBtn?.addEventListener('click', () => this.findBestLiveScale());
         document.getElementById('closeLiveScalePianoBtn')?.addEventListener('click', () => this.closeLiveScalePiano());
         document.getElementById('liveScalePianoPopup')?.addEventListener('click', (event) => {
             if (event.target.id === 'liveScalePianoPopup') this.closeLiveScalePiano();
@@ -1220,6 +1233,14 @@ class ChordAnnotatorApp {
         const exact = (this.scales || []).find((scale) => scale.title.toLowerCase() === query);
         if (exact) this.chooseLiveScale(exact.id);
         else this.syncLiveScaleField();
+    }
+
+    findBestLiveScale() {
+        if (!this.liveMode || !this.currentSong) return;
+        const chords = this.liveChordSequence();
+        const scale = MusicTheory.bestScaleForChords(chords, this.scales);
+        if (!scale) return;
+        this.chooseLiveScale(scale.id);
     }
 
     chooseLiveScale(scaleId) {
