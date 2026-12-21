@@ -137,6 +137,20 @@
         return normalizePreferredScale(next);
     }
 
+    function transposeScaleId(scaleId, semitones) {
+        const raw = String(scaleId || '');
+        const splitAt = raw.indexOf(':');
+        if (splitAt <= 0 || splitAt === raw.length - 1) return raw;
+        const typeId = raw.slice(0, splitAt);
+        const rootName = raw.slice(splitAt + 1);
+        const type = SCALE_TYPES.find((item) => item.id === typeId);
+        if (!type) return raw;
+        const source = type.minor && !/m$/i.test(rootName) ? `${rootName}m` : rootName;
+        const nextRoot = transposeScale(source, semitones || 0);
+        if (!nextRoot) return raw;
+        return `${typeId}:${nextRoot}`;
+    }
+
     function toggleScaleQuality(scale) {
         const parsed = parseChordRoot(normalizeScale(scale));
         if (!parsed) return scale;
@@ -541,6 +555,7 @@
         transposeRoot,
         transposeChordName,
         transposeScale,
+        transposeScaleId,
         toggleScaleQuality,
         chordMidiNotes,
         chordSpelledNotes,

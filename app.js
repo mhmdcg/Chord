@@ -1039,10 +1039,28 @@ class ChordAnnotatorApp {
         board.setAttribute('aria-label', `${scale.title} on piano keys`);
     }
 
-    songTheoryScale() {
+    storedTheoryScale() {
         const id = this.currentSong && this.currentSong.scaleId;
         if (!id) return null;
         return (this.scales || []).find((scale) => scale.id === id) || null;
+    }
+
+    songTheoryScale() {
+        const scale = this.storedTheoryScale();
+        if (!scale) return null;
+        const steps = this.liveMode ? (this.liveTransposeOffset || 0) : 0;
+        if (!steps) return scale;
+        const nextId = MusicTheory.transposeScaleId(scale.id, steps);
+        return (this.scales || []).find((item) => item.id === nextId) || scale;
+    }
+
+    storedScaleIdForChoice(scaleId) {
+        const scale = (this.scales || []).find((item) => item.id === scaleId) || null;
+        if (!scale) return '';
+        const steps = this.liveMode ? (this.liveTransposeOffset || 0) : 0;
+        if (!steps) return scale.id;
+        const originalId = MusicTheory.transposeScaleId(scale.id, -steps);
+        return (this.scales || []).some((item) => item.id === originalId) ? originalId : scale.id;
     }
 
     syncLiveScaleField(forceValue) {
@@ -1207,7 +1225,7 @@ class ChordAnnotatorApp {
     chooseLiveScale(scaleId) {
         if (!this.liveMode || this.editingIndex < 0 || !this.songs[this.editingIndex] || !this.currentSong) return;
         const scale = (this.scales || []).find((item) => item.id === scaleId) || null;
-        const id = scale ? scale.id : '';
+        const id = this.storedScaleIdForChoice(scale ? scale.id : '');
         const input = document.getElementById('liveScaleSearch');
         if (input) input.value = scale ? scale.title : '';
         this.currentSong.scaleId = id;
@@ -1312,11 +1330,13 @@ class ChordAnnotatorApp {
             this.renderLiveSheet();
             this.setLyricsScrollTop(scrollTop);
             this.updateLiveScaleLabel();
+            this.syncLiveScaleField(true);
             return;
         }
         this.liveTransposeOffset = target;
         this.transposeSong(delta);
         this.updateLiveScaleLabel();
+        this.syncLiveScaleField(true);
     }
 
     transposeLiveSong(semitones) {
@@ -1328,11 +1348,13 @@ class ChordAnnotatorApp {
             this.renderLiveSheet();
             this.setLyricsScrollTop(scrollTop);
             this.updateLiveScaleLabel();
+            this.syncLiveScaleField(true);
             return;
         }
         this.transposeSong(semitones);
         this.liveTransposeOffset += semitones;
         this.updateLiveScaleLabel();
+        this.syncLiveScaleField(true);
     }
 
     resetLiveScale() {
