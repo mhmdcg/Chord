@@ -146,4 +146,12 @@ eq(theory.transposeScaleId('major:F#', -1), 'major:F', 'F# major down a half ste
 eq(theory.transposeScaleId('', 1), '', 'empty scale id stays empty');
 eq(theory.transposeScaleId('phrygian:C', 0), 'phrygian:C', 'zero steps keeps the same scale id');
 
+eq(theory.bestScaleForChords([]), null, 'no chords means no scale');
+eq(theory.bestScaleForChords(['Cm', 'Bbm', 'Fm', 'Db', 'Cm']).id, 'phrygian:C', 'C phrygian chords resolve to C phrygian');
+eq(theory.bestScaleForChords(['Gm', 'Bb', 'A', 'Gm', 'Bb', 'A']).id, 'harmonic-minor:Dm', 'A major over Gm and Bb resolves to D harmonic minor');
+eq(theory.bestScaleForChords(['F#m', 'C#7', 'Bm', 'F#m']).id, 'harmonic-minor:F#m', 'major dominant resolves to harmonic minor');
+eq(theory.bestScaleForChords(['Dm', 'Eb', 'Cm', 'Gm', 'Dm', 'Dm']).id, 'phrygian:D', 'flat second resolves to D phrygian');
+eq(theory.bestScaleForChords(['C', 'F', 'G', 'Am', 'C']).id, 'major:C', 'C major cadence resolves to C major');
+eq(theory.bestScaleForChords(['C', 'F', 'G', 'Am', 'C']).notes.length >= 7, true, 'a full major scale beats its pentatonic subset');
+
 console.log('All transposition spelling tests passed.');

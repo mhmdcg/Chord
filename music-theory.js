@@ -519,6 +519,68 @@
         });
     }
 
+    function chordRootPitchClass(chord) {
+        const lead = String(chord || '').trim().split('/')[0];
+        const parsed = parseChordRoot(lead);
+        if (!parsed) return null;
+        const pc = noteIndex(parsed.root);
+        return pc == null ? null : pc;
+    }
+
+    function scalePitchClasses(scale) {
+        const pcs = new Set();
+        if (!scale) return pcs;
+        (scale.notes || []).forEach((note) => {
+            pcs.add(wrapPc((scale.rootPc || 0) + note.interval));
+        });
+        return pcs;
+    }
+
+    function bestScaleForChords(chords, catalog) {
+        const names = (chords || []).map((chord) => String(chord || '').trim()).filter(Boolean);
+        if (!names.length) return null;
+        const scales = catalog && catalog.length ? catalog : scaleCatalog();
+        const rootCounts = new Map();
+        names.forEach((chord) => {
+            const pc = chordRootPitchClass(chord);
+            if (pc == null) return;
+            rootCounts.set(pc, (rootCounts.get(pc) || 0) + 1);
+        });
+        const firstRoot = chordRootPitchClass(names[0]);
+        const lastRoot = chordRootPitchClass(names[names.length - 1]);
+        let best = null;
+        scales.forEach((scale) => {
+            const pcs = scalePitchClasses(scale);
+            let hit = 0;
+            let miss = 0;
+            names.forEach((chord) => {
+                const notes = chordMidiNotes(chord);
+                notes.forEach((midi) => {
+                    if (pcs.has(wrapPc(midi))) hit += 1;
+                    else miss += 1;
+                });
+                const root = chordRootPitchClass(chord);
+                if (root == null) return;
+                if (pcs.has(root)) hit += 1;
+                else miss += 2;
+            });
+            if (!hit && !miss) return;
+            const tonic = (rootCounts.get(scale.rootPc) || 0) * 2
+                + (lastRoot === scale.rootPc ? 3 : 0)
+                + (firstRoot === scale.rootPc ? 1 : 0);
+            const fuller = (scale.notes || []).length >= 7 ? 1 : 0;
+            const candidate = { scale, miss, hit, tonic, fuller };
+            if (!best
+                || candidate.miss < best.miss
+                || (candidate.miss === best.miss && candidate.hit > best.hit)
+                || (candidate.miss === best.miss && candidate.hit === best.hit && candidate.tonic > best.tonic)
+                || (candidate.miss === best.miss && candidate.hit === best.hit && candidate.tonic === best.tonic && candidate.fuller > best.fuller)) {
+                best = candidate;
+            }
+        });
+        return best ? best.scale : null;
+    }
+
     function scaleKeyboardNotes(scale, startMidi, endMidi) {
         if (!scale) return [];
         const byPc = new Map();
@@ -562,6 +624,7 @@
         scaleCatalog,
         scaleFilterButtons: function scaleFilterButtons() { return SCALE_FILTERS.map((filter) => ({ ...filter })); },
         filterScales,
+        bestScaleForChords,
         scaleKeyboardNotes,
         formatChordDisplay,
         romanizeToLatin,
