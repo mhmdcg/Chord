@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:05:51.902Z",
+  "updatedAt": "2026-12-21T19:15:45.479Z",
   "songs": [
     {
       "title": "خیال",
@@ -51984,6 +51984,498 @@
       "chordColors": {},
       "createdAt": "2026-12-14T23:16:07.355Z",
       "id": "s-mxnw5smz-nmgroics"
+    },
+    {
+      "title": "بنشین تماشایت کنم",
+      "artist": "آرمان گرشاسبی",
+      "lyrics": "عمری به هر کوی و گذر گشتم که پیدایت کنم\nاکنون که پیدا کرده ام بنشین تماشایت کنم\nبنشین که با من هر نظر با چشم دل با چشم سر\nهر لحظه خود را مست تر از روی زیبایت کنم\nای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن\nبازی نکن با من و صحنه را در پرده آخر آتش نزن\nعمری به هر کوی و گذر گشتم که پیدایت کنم\nاکنون که پیدا کرده ام بنشین تماشایت کنم\nبنشین که با من هر نظر با چشم دل با چشم سر\nهر لحظه خود را مست تر از روی زیبایت کنم\nای عطر و نور تو امان یک دم اگر یابم امان\nوین جان بر لب مانده را مهمان لبهایت کنم\nبوسم تو را با هر نفس ای بخت دور از دسترس\nای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن\nبازی نکن با من و صحنه را در پرده آخر آتش نزن\nعمری به هر کوی و گذر گشتم که پیدایت کنم\nاکنون که پیدا کرده ام بنشین تماشایت کنم\nبنشین که با من هر نظر با چشم دل با چشم سر\nهر لحظه خود را مست تر از روی زیبایت کنم",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Gm        C7                                       Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "C7",
+                "col": 10
+              },
+              {
+                "name": "Cm",
+                "col": 51
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عمری به هر کوی و گذر گشتم که پیدایت کنم",
+            "source": "عمری به هر کوی و گذر گشتم که پیدایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm        Gm                                 Cm7",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Cm7",
+                "col": 45
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اکنون که پیدا کرده ام بنشین تماشایت کنم",
+            "source": "اکنون که پیدا کرده ام بنشین تماشایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm   C7                         Cm7              F",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "C7",
+                "col": 5
+              },
+              {
+                "name": "Cm7",
+                "col": 32
+              },
+              {
+                "name": "F",
+                "col": 49
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بنشین که با من هر نظر با چشم دل با چشم سر",
+            "source": "بنشین که با من هر نظر با چشم دل با چشم سر"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                                              Cm7",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 48
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هر لحظه خود را مست تر از روی زیبایت کنم",
+            "source": "هر لحظه خود را مست تر از روی زیبایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm    Dm7  Eb            Dm        Eb     Dm      Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm7",
+                "col": 6
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 25
+              },
+              {
+                "name": "Eb",
+                "col": 35
+              },
+              {
+                "name": "Dm",
+                "col": 42
+              },
+              {
+                "name": "Gm",
+                "col": 50
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن",
+            "source": "ای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     Dm  Cm     Dm           Eb    F      Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Eb",
+                "col": 31
+              },
+              {
+                "name": "F",
+                "col": 37
+              },
+              {
+                "name": "Gm",
+                "col": 44
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بازی نکن با من و صحنه را در پرده آخر آتش نزن",
+            "source": "بازی نکن با من و صحنه را در پرده آخر آتش نزن"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                                   Dm7",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Dm7",
+                "col": 53
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عمری به هر کوی و گذر گشتم که پیدایت کنم",
+            "source": "عمری به هر کوی و گذر گشتم که پیدایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                                                Cm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 50
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اکنون که پیدا کرده ام بنشین تماشایت کنم",
+            "source": "اکنون که پیدا کرده ام بنشین تماشایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                                  Cm7",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 52
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بنشین که با من هر نظر با چشم دل با چشم سر",
+            "source": "بنشین که با من هر نظر با چشم دل با چشم سر"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                                               Cm7",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 49
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هر لحظه خود را مست تر از روی زیبایت کنم",
+            "source": "هر لحظه خود را مست تر از روی زیبایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm                         G",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "G",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای عطر و نور تو امان یک دم اگر یابم امان",
+            "source": "ای عطر و نور تو امان یک دم اگر یابم امان"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm7             Cm Em7                       G",
+            "placements": [
+              {
+                "name": "Cm7",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              },
+              {
+                "name": "Em7",
+                "col": 19
+              },
+              {
+                "name": "G",
+                "col": 45
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "وین جان بر لب مانده را مهمان لبهایت کنم",
+            "source": "وین جان بر لب مانده را مهمان لبهایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm       Gm              ",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بوسم تو را با هر نفس ای بخت دور از دسترس",
+            "source": "بوسم تو را با هر نفس ای بخت دور از دسترس"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm    Dm7  Eb            Dm        Eb     Dm      Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm7",
+                "col": 6
+              },
+              {
+                "name": "Eb",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 25
+              },
+              {
+                "name": "Eb",
+                "col": 35
+              },
+              {
+                "name": "Dm",
+                "col": 42
+              },
+              {
+                "name": "Gm",
+                "col": 50
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن",
+            "source": "ای چشم تو شیشه ی عمر من آغوش تو غربتم را وطن"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm     Dm  Cm     Dm           Eb    F      Gm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Dm",
+                "col": 7
+              },
+              {
+                "name": "Cm",
+                "col": 11
+              },
+              {
+                "name": "Dm",
+                "col": 18
+              },
+              {
+                "name": "Eb",
+                "col": 31
+              },
+              {
+                "name": "F",
+                "col": 37
+              },
+              {
+                "name": "Gm",
+                "col": 44
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بازی نکن با من و صحنه را در پرده آخر آتش نزن",
+            "source": "بازی نکن با من و صحنه را در پرده آخر آتش نزن"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                                   Dm7",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Dm7",
+                "col": 53
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "عمری به هر کوی و گذر گشتم که پیدایت کنم",
+            "source": "عمری به هر کوی و گذر گشتم که پیدایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                                                Cm",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 50
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اکنون که پیدا کرده ام بنشین تماشایت کنم",
+            "source": "اکنون که پیدا کرده ام بنشین تماشایت کنم"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm                                                  Cm7",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 52
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بنشین که با من هر نظر با چشم دل با چشم سر",
+            "source": "بنشین که با من هر نظر با چشم دل با چشم سر"
+          },
+          {
+            "kind": "chords",
+            "source": "Dm                                               Cm7",
+            "placements": [
+              {
+                "name": "Dm",
+                "col": 0
+              },
+              {
+                "name": "Cm7",
+                "col": 49
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هر لحظه خود را مست تر از روی زیبایت کنم",
+            "source": "هر لحظه خود را مست تر از روی زیبایت کنم"
+          }
+        ],
+        "chordCount": 64,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-21T19:15:38.239Z",
+      "id": "s-mxxnnhq7-s3pd2yru"
     },
     {
       "title": "بهت قول میدم",
