@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:00:46.699Z",
+  "updatedAt": "2026-12-21T15:01:04.605Z",
   "songs": [
     {
       "title": "خیال",
@@ -4444,7 +4444,8 @@
       "chordColors": {},
       "createdAt": "2026-10-31T12:51:31.343Z",
       "easySemitones": 1,
-      "favorite": true
+      "favorite": true,
+      "scaleId": "major:B"
     },
     {
       "title": "چشم من",
