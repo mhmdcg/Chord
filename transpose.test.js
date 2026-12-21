@@ -137,4 +137,13 @@ eq(theory.filterScales(scales, { types: [], accidentals: ['#'] }).length, 0, 'a 
 eq(theory.filterScales(scales, { types: ['major'], accidentals: ['#'] }).some((scale) => scale.title.includes('pentatonic')), false, 'pentatonic stays out while its button is off');
 eq(theory.scaleFilterButtons().map((filter) => filter.label).slice(0, 6).join(','), 'b,#,Minor,Major,Harmonic,Melodic', 'filter button order');
 
+eq(theory.transposeScaleId('phrygian:C', 1), 'phrygian:Db', 'C phrygian up a half step is Db phrygian');
+eq(theory.transposeScaleId('phrygian:C', -1), 'phrygian:B', 'C phrygian down a half step is B phrygian');
+eq(theory.transposeScaleId('phrygian:C', 12), 'phrygian:C', 'twelve half steps returns to C phrygian');
+eq(theory.transposeScaleId('minor:Cm', 1), 'minor:C#m', 'C minor up a half step is C# minor');
+eq(theory.transposeScaleId('harmonic-minor:Dm', 2), 'harmonic-minor:Em', 'D harmonic minor up a whole step is E harmonic minor');
+eq(theory.transposeScaleId('major:F#', -1), 'major:F', 'F# major down a half step is F major');
+eq(theory.transposeScaleId('', 1), '', 'empty scale id stays empty');
+eq(theory.transposeScaleId('phrygian:C', 0), 'phrygian:C', 'zero steps keeps the same scale id');
+
 console.log('All transposition spelling tests passed.');
