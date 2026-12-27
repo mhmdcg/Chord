@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:06:00.053Z",
+  "updatedAt": "2026-12-27T08:20:08.390Z",
   "songs": [
     {
       "title": "خیال",
@@ -53330,6 +53330,566 @@
       "chordColors": {},
       "createdAt": "2026-12-21T19:15:38.239Z",
       "id": "s-mxxnnhq7-s3pd2yru"
+    },
+    {
+      "title": "مغرور",
+      "artist": "اشوان",
+      "lyrics": "دیوونه ی من معلومه کجایی\nقرار نبود آخه اینهمه جدایی\nقرار نبود آخه تنهائیــا\nبیا بیا بیا بیا\nبلد نبودی این آدم مغرورو\nنبودی جاش یهو بندازتت دور و\nواسه هر اشتباهی بشی مجبور و\nبیا بیا بیا بیا\nدلم تنگه واسه چشمای خوش رنگت\nکجایی که دلم بدجور شده تنگت\nمیرقصیدم برات میزدی هر سازی\nحواست نیست واسه یه شهر خاطره میسازی\nتو که خودت میدونی ، توو قلبِ من میمونی\nلا اقل بمون یه کاری کن ، به ظاهر بی قراری کن\nآبرو داری کن نرو\nیادت بیار\nاون همه خاطره ی لعنتی رو یادت میاد یا نه\nفقط یادت بیار\nحالِ من بدتر از این نمیشه دیگه تهِ داستانم\nیادت بیار\nمنی که به خاطرت تو روی هر کی بود وایسادم\nفقط یادت بیار\nمن خودم باعث شدم که اینجوری از چشمِ تو افتادم\nتوو شلوغی هر جایی حس کردی تنهایی\nمنو یادت بیــــــــار\nهر جا کم آوردی ، از زندگی خوردی\nمنو یادت بیار ، یادت بیار",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Fm               Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دیوونه ی من معلومه کجایی",
+            "source": "دیوونه ی من معلومه کجایی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm             Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قرار نبود آخه اینهمه جدایی",
+            "source": "قرار نبود آخه اینهمه جدایی"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قرار نبود آخه تنهائیــا",
+            "source": "قرار نبود آخه تنهائیــا"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بیا بیا بیا بیا",
+            "source": "بیا بیا بیا بیا"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm       Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بلد نبودی این آدم مغرورو",
+            "source": "بلد نبودی این آدم مغرورو"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm            Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 14
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "نبودی جاش یهو بندازتت دور و",
+            "source": "نبودی جاش یهو بندازتت دور و"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "واسه هر اشتباهی بشی مجبور و",
+            "source": "واسه هر اشتباهی بشی مجبور و"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm       Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "بیا بیا بیا بیا",
+            "source": "بیا بیا بیا بیا"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm       Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 9
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "دلم تنگه واسه چشمای خوش رنگت",
+            "source": "دلم تنگه واسه چشمای خوش رنگت"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm        Cm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "کجایی که دلم بدجور شده تنگت",
+            "source": "کجایی که دلم بدجور شده تنگت"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "میرقصیدم برات میزدی هر سازی",
+            "source": "میرقصیدم برات میزدی هر سازی"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm                          Eb                  Fm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 28
+              },
+              {
+                "name": "Fm",
+                "col": 48
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "حواست نیست واسه یه شهر خاطره میسازی",
+            "source": "حواست نیست واسه یه شهر خاطره میسازی"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab              Cm       Ab              Cm",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 16
+              },
+              {
+                "name": "Ab",
+                "col": 25
+              },
+              {
+                "name": "Cm",
+                "col": 41
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو که خودت میدونی ، توو قلبِ من میمونی",
+            "source": "تو که خودت میدونی ، توو قلبِ من میمونی"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm  Cm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 4
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "لا اقل بمون یه کاری کن ، به ظاهر بی قراری کن",
+            "source": "لا اقل بمون یه کاری کن ، به ظاهر بی قراری کن"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm              Ab",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "آبرو داری کن نرو",
+            "source": "آبرو داری کن  نرو"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یادت بیار",
+            "source": "یادت بیار"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb        Gm     Fm          Cm",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Gm",
+                "col": 10
+              },
+              {
+                "name": "Fm",
+                "col": 17
+              },
+              {
+                "name": "Cm",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اون همه خاطره ی لعنتی رو یادت میاد یا نه",
+            "source": "اون همه خاطره ی لعنتی رو یادت میاد یا نه"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm        Eb",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط یادت بیار",
+            "source": "فقط یادت بیار"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab              Fm      Bb                      Gm",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Fm",
+                "col": 16
+              },
+              {
+                "name": "Bb",
+                "col": 24
+              },
+              {
+                "name": "Gm",
+                "col": 48
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "حالِ من بدتر از این نمیشه دیگه تهِ داستانم",
+            "source": "حالِ من بدتر از این نمیشه دیگه تهِ داستانم"
+          },
+          {
+            "kind": "chords",
+            "source": "Cm",
+            "placements": [
+              {
+                "name": "Cm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "یادت بیار",
+            "source": "یادت بیار"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb                     Eb",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منی که به خاطرت تو روی هر کی بود وایسادم",
+            "source": "منی که به خاطرت تو روی هر کی بود وایسادم"
+          },
+          {
+            "kind": "chords",
+            "source": "Gm",
+            "placements": [
+              {
+                "name": "Gm",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "فقط یادت بیار",
+            "source": "فقط یادت بیار"
+          },
+          {
+            "kind": "chords",
+            "source": "Fm                              Bb                       Gm",
+            "placements": [
+              {
+                "name": "Fm",
+                "col": 0
+              },
+              {
+                "name": "Bb",
+                "col": 32
+              },
+              {
+                "name": "Gm",
+                "col": 57
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "من خودم باعث شدم که اینجوری از چشمِ تو افتادم",
+            "source": "من خودم باعث شدم که اینجوری از چشمِ تو افتادم"
+          },
+          {
+            "kind": "chords",
+            "source": "Ab                         Cm",
+            "placements": [
+              {
+                "name": "Ab",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "توو شلوغی هر جایی حس کردی تنهایی",
+            "source": "توو شلوغی هر جایی حس کردی تنهایی"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb Cm          Ab",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Cm",
+                "col": 3
+              },
+              {
+                "name": "Ab",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو یادت بیــــــــار",
+            "source": "منو یادت بیــــــــار"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb           Eb                  Gm",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Eb",
+                "col": 13
+              },
+              {
+                "name": "Gm",
+                "col": 33
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "هر جا کم آوردی ، از زندگی خوردی",
+            "source": "هر جا کم آوردی ، از زندگی خوردی"
+          },
+          {
+            "kind": "chords",
+            "source": "Bb           Ab        Bb",
+            "placements": [
+              {
+                "name": "Bb",
+                "col": 0
+              },
+              {
+                "name": "Ab",
+                "col": 13
+              },
+              {
+                "name": "Bb",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "منو یادت بیار ، یادت بیار",
+            "source": "منو یادت بیار ، یادت بیار"
+          }
+        ],
+        "chordCount": 59,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-27T08:20:01.664Z",
+      "id": "s-my5kvhfl-ajfu421p"
     }
   ],
   "chordColors": {
