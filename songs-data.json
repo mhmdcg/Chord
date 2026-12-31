@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:09:28.111Z",
+  "updatedAt": "2026-12-31T19:12:33.348Z",
   "songs": [
     {
       "title": "خیال",
@@ -53890,6 +53890,903 @@
       "chordColors": {},
       "createdAt": "2026-12-27T08:20:01.664Z",
       "id": "s-my5kvhfl-ajfu421p"
+    },
+    {
+      "title": "بهانه",
+      "artist": "معین",
+      "lyrics": "ای تو بهانه واسه موندن\nای نهایت رسیدن\nای تو خود لحظه ی بودن\nتو طلوع صبح خورشید و دمیدن\nای همه خوبی همه پاکی\nتو کلام آخر من\nای تو پر از وسوسه ی عشق\nتو شدی تمامی زندگی من\nاسم تو هر چی که میگم\nهمه تکراره تو حرفای دل من\nچشم تو هرجا که میرم\nجاریه تو چشمای منتظر من\nای تو بهانه واسه موندن\nای نهایت رسیدن\nای تو خود لحظه ی بودن\nتو طلوع صبح خورشید و دمیدن\nتو رو اون لحظه که دیدم\nبه بهانه هام رسیدم\nاز تو تصویری کشیدم\nکه اونو هیچ جا ندیدم\nتو رو از نگات شناختم\nقصه از عشق تو ساختم\nتو رو از خودت گرفتم\nبا تو یک خاطره ساختم\nای تو بهانه واسه موندن\nای نهایت رسیدن\nای تو خود لحظه ی بودن\nتو طلوع صبح خورشید و دمیدن\nای همه خوبی همه پاکی\nتو کلام آخر من\nای تو پر از وسوسه ی عشق\nتو شدی تمامی زندگی من",
+      "annotations": [],
+      "sheet": {
+        "lines": [
+          {
+            "kind": "chords",
+            "source": "Am    D Bm     Em",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "Bm",
+                "col": 8
+              },
+              {
+                "name": "Em",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Am    D Bm     Em",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "Bm",
+                "col": 8
+              },
+              {
+                "name": "Em",
+                "col": 15
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "          Em          ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو بهانه واسه موندن",
+            "source": "ای تو بهانه واسه موندن"
+          },
+          {
+            "kind": "chords",
+            "source": "     Am     ",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای نهایت رسیدن",
+            "source": "ای نهایت رسیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "             D7           D             ",
+            "placements": [
+              {
+                "name": "D7",
+                "col": 13
+              },
+              {
+                "name": "D",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو خود لحظه ی بودن",
+            "source": "ای تو خود لحظه ی بودن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em        C                  B7      ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 10
+              },
+              {
+                "name": "B7",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو طلوع صبح خورشید و دمیدن",
+            "source": "تو طلوع صبح خورشید و دمیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em           ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای همه خوبی همه پاکی",
+            "source": "ای  همه خوبی همه پاکی"
+          },
+          {
+            "kind": "chords",
+            "source": "Am    ",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو کلام آخر من",
+            "source": "تو کلام آخر من"
+          },
+          {
+            "kind": "chords",
+            "source": "             D7            D             ",
+            "placements": [
+              {
+                "name": "D7",
+                "col": 13
+              },
+              {
+                "name": "D",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو پر از وسوسه ی عشق",
+            "source": "ای تو پر از وسوسه ی عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Em      C           B7     ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 8
+              },
+              {
+                "name": "B7",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو شدی تمامی زندگی من",
+            "source": "تو شدی تمامی زندگی من"
+          },
+          {
+            "kind": "chords",
+            "source": "Em    D      Am     Em",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "Am",
+                "col": 13
+              },
+              {
+                "name": "Em",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em    D          C",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "C",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em C G          A",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "G",
+                "col": 5
+              },
+              {
+                "name": "A",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em C G          A",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "G",
+                "col": 5
+              },
+              {
+                "name": "A",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "A                     Em",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "اسم تو هر چی که میگم",
+            "source": "اسم تو هر چی که میگم"
+          },
+          {
+            "kind": "chords",
+            "source": "Em Am Em                  C",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 3
+              },
+              {
+                "name": "Em",
+                "col": 6
+              },
+              {
+                "name": "C",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "همه تکراره تو حرفای دل من",
+            "source": "همه تکراره تو حرفای  دل  من"
+          },
+          {
+            "kind": "chords",
+            "source": "A                    Em",
+            "placements": [
+              {
+                "name": "A",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "چشم تو هرجا که میرم",
+            "source": "چشم تو هرجا که میرم"
+          },
+          {
+            "kind": "chords",
+            "source": "Em Am Em                  C",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "Am",
+                "col": 3
+              },
+              {
+                "name": "Em",
+                "col": 6
+              },
+              {
+                "name": "C",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "جاریه تو چشمای منتظر من",
+            "source": "جاریه تو چشمای منتظر من"
+          },
+          {
+            "kind": "chords",
+            "source": "          Em          ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو بهانه واسه موندن",
+            "source": "ای تو بهانه واسه موندن"
+          },
+          {
+            "kind": "chords",
+            "source": "     Am     ",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای نهایت رسیدن",
+            "source": "ای نهایت رسیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "             D7           D             ",
+            "placements": [
+              {
+                "name": "D7",
+                "col": 13
+              },
+              {
+                "name": "D",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو خود لحظه ی بودن",
+            "source": "ای تو خود لحظه ی بودن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em        C                  B7      ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 10
+              },
+              {
+                "name": "B7",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو طلوع صبح خورشید و دمیدن",
+            "source": "تو طلوع صبح خورشید و دمیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em    D      Am     Em",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "Am",
+                "col": 13
+              },
+              {
+                "name": "Em",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em    D          C",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 6
+              },
+              {
+                "name": "C",
+                "col": 17
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em C G          A",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "G",
+                "col": 5
+              },
+              {
+                "name": "A",
+                "col": 16
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "Em D C D Em C G          A",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 3
+              },
+              {
+                "name": "C",
+                "col": 5
+              },
+              {
+                "name": "D",
+                "col": 7
+              },
+              {
+                "name": "Em",
+                "col": 9
+              },
+              {
+                "name": "C",
+                "col": 12
+              },
+              {
+                "name": "G",
+                "col": 14
+              },
+              {
+                "name": "A",
+                "col": 25
+              }
+            ]
+          },
+          {
+            "kind": "chords",
+            "source": "D                       Em",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو رو اون لحظه که دیدم",
+            "source": "تو رو اون لحظه که دیدم"
+          },
+          {
+            "kind": "chords",
+            "source": "        C    D       C        ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 8
+              },
+              {
+                "name": "D",
+                "col": 13
+              },
+              {
+                "name": "C",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "به بهانه هام رسیدم",
+            "source": "به بهانه هام رسیدم"
+          },
+          {
+            "kind": "chords",
+            "source": "C                     D",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "از تو تصویری کشیدم",
+            "source": "از تو تصویری کشیدم"
+          },
+          {
+            "kind": "chords",
+            "source": "         Em    C       D        ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 9
+              },
+              {
+                "name": "C",
+                "col": 15
+              },
+              {
+                "name": "D",
+                "col": 23
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "که اونو هیچ جا ندیدم",
+            "source": "که اونو هیچ جا ندیدم"
+          },
+          {
+            "kind": "chords",
+            "source": "D                    Em",
+            "placements": [
+              {
+                "name": "D",
+                "col": 0
+              },
+              {
+                "name": "Em",
+                "col": 21
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو رو از نگات شناختم",
+            "source": "تو رو از نگات شناختم"
+          },
+          {
+            "kind": "chords",
+            "source": "        C     D     C         ",
+            "placements": [
+              {
+                "name": "C",
+                "col": 8
+              },
+              {
+                "name": "D",
+                "col": 14
+              },
+              {
+                "name": "C",
+                "col": 20
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "قصه از عشق تو ساختم",
+            "source": "قصه از عشق تو ساختم"
+          },
+          {
+            "kind": "chords",
+            "source": "C                     D",
+            "placements": [
+              {
+                "name": "C",
+                "col": 0
+              },
+              {
+                "name": "D",
+                "col": 22
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو رو از خودت گرفتم",
+            "source": "تو رو از خودت گرفتم"
+          },
+          {
+            "kind": "chords",
+            "source": "           Em           D           ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 11
+              },
+              {
+                "name": "D",
+                "col": 24
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "با تو یک خاطره ساختم",
+            "source": "با تو یک خاطره ساختم"
+          },
+          {
+            "kind": "chords",
+            "source": "          Em          ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 10
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو بهانه واسه موندن",
+            "source": "ای تو بهانه واسه موندن"
+          },
+          {
+            "kind": "chords",
+            "source": "     Am     ",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 5
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای نهایت رسیدن",
+            "source": "ای نهایت رسیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "             D7           D             ",
+            "placements": [
+              {
+                "name": "D7",
+                "col": 13
+              },
+              {
+                "name": "D",
+                "col": 26
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو خود لحظه ی بودن",
+            "source": "ای تو خود لحظه ی بودن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em        C                  B7      ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 10
+              },
+              {
+                "name": "B7",
+                "col": 29
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو طلوع صبح خورشید و دمیدن",
+            "source": "تو طلوع صبح خورشید و دمیدن"
+          },
+          {
+            "kind": "chords",
+            "source": "Em           ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای همه خوبی همه پاکی",
+            "source": "ای  همه خوبی همه پاکی"
+          },
+          {
+            "kind": "chords",
+            "source": "Am    ",
+            "placements": [
+              {
+                "name": "Am",
+                "col": 0
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو کلام آخر من",
+            "source": "تو کلام آخر من"
+          },
+          {
+            "kind": "chords",
+            "source": "             D7            D             ",
+            "placements": [
+              {
+                "name": "D7",
+                "col": 13
+              },
+              {
+                "name": "D",
+                "col": 27
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "ای تو پر از وسوسه ی عشق",
+            "source": "ای تو پر از وسوسه ی عشق"
+          },
+          {
+            "kind": "chords",
+            "source": "Em C Em C Em      C           B7     ",
+            "placements": [
+              {
+                "name": "Em",
+                "col": 0
+              },
+              {
+                "name": "C",
+                "col": 3
+              },
+              {
+                "name": "Em",
+                "col": 5
+              },
+              {
+                "name": "C",
+                "col": 8
+              },
+              {
+                "name": "Em",
+                "col": 10
+              },
+              {
+                "name": "C",
+                "col": 18
+              },
+              {
+                "name": "B7",
+                "col": 30
+              }
+            ]
+          },
+          {
+            "kind": "lyric",
+            "text": "تو شدی تمامی زندگی من",
+            "source": "تو شدی تمامی زندگی من"
+          }
+        ],
+        "chordCount": 113,
+        "align": "right"
+      },
+      "textAlign": "right",
+      "scale": "",
+      "timeTop": 4,
+      "timeBottom": 4,
+      "tempo": "",
+      "lyricTheme": "light",
+      "chordsLocked": false,
+      "splits": [],
+      "downbeats": [],
+      "videoSeconds": 60,
+      "videoStillSeconds": 7,
+      "videoEndStillSeconds": 7,
+      "chordColors": {},
+      "createdAt": "2026-12-31T19:12:25.329Z",
+      "id": "s-mybxxvjl-p8uuhrhs"
     }
   ],
   "chordColors": {
